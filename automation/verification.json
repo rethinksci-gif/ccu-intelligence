@@ -6,7 +6,7 @@
       "conflicting or unsupported numerical data"
     ],
     "source_url": "https://www.ineratec.de/en/news/era-th2-selected-funding-eu-innovation-fund",
-    "checked_at": "2026-12-03T05:50:38.547181+00:00",
+    "checked_at": "2026-12-04T06:34:17.549691+00:00",
     "source_sha256": "b34d37cad0979dd0bc6c8eb74eee8e098e1096ca2e8c75815e37a08553ae8201",
     "checks": {}
   },
@@ -17,7 +17,7 @@
       "semantic evidence checks failed"
     ],
     "source_url": "https://europeanenergy.com/2026/10/29/greenfield-global-and-european-energy-sign-joint-venture-to-establish-a-platform-for-large-scale-e-methanol-production-in-quebec-canada/",
-    "checked_at": "2026-12-03T05:50:39.155255+00:00",
+    "checked_at": "2026-12-04T06:34:18.445590+00:00",
     "source_sha256": "d49c258edc322cb82fefe8af0aea5e2d56790d24503f78fe4dad901e0690e369",
     "checks": {
       "support": true,
@@ -35,7 +35,7 @@
     "status": "VERIFIED",
     "reasons": [],
     "source_url": "https://europeanenergy.com/2026/11/19/european-energy-metafuels-and-norwegian-partner-to-develop-danish-e-saf/",
-    "checked_at": "2026-12-03T05:50:43.653852+00:00",
+    "checked_at": "2026-12-04T06:34:21.791934+00:00",
     "source_sha256": "de46e530f2542b988df581b601c67752d3c07a4ab1aa123443d28759f37e9adf",
     "checks": {
       "support": true,
@@ -50,19 +50,20 @@
     "citations": [
       "European Energy, Norwegian and Metafuels have signed a memorandum of understanding to develop an e-SAF value chain for Denmark.",
       "Copenhagen, Denmark, 19th November 2026",
+      "its operational e-methanol facility at Kassø in southern Denmark",
       "Front end engineering and design is close to completion (end 2026), and the plant will be operational in 2030.",
       "The partnership builds on heads of terms already in place between Metafuels and Norwegian for the future offtake of e-SAF from Turbe",
       "Metafuels will convert into synthetic aviation fuel using its aerobrew demonstration plant at PSI in Switzerland",
+      "delivering up to 90% lower lifecycle emissions than fossil kerosene",
       "Under ReFuelEU Aviation, e-SAF sub-mandates come into force from 2030",
-      "Its Kassø facility in southern Denmark, which began operating in May 2025, is the world’s first large-scale e-methanol facility, with capacity of up to 42,000 tonnes of e-methanol a year.",
-      "delivering up to 90% lower lifecycle emissions than fossil kerosene"
+      "which began operating in May 2025, is the world’s first large-scale e-methanol facility, with capacity of up to 42,000 tonnes of e-methanol a year."
     ],
     "notes": [
-      "All claims are supported by the supplied press release: MoU signed 19 Nov 2026; Kassø operational since May 2025 with capacity up to 42,000 t/y e-methanol; Turbe FEED close to completion end-2026 and operational in 2030; heads of terms between Metafuels and Norwegian for Turbe offtake; showcase flight via PSI demonstration plant in Switzerland; ReFuelEU e-SAF sub-mandates from 2030; 90% lifecycle-emission reduction attributed to Metafuels as a company claim.",
-      "The candidate correctly frames the MoU as non-binding and the Turbe dates as targets with no FID or financing reported, consistent with the source.",
-      "The quote field attached to each claim is a CEO quotation rather than the specific supporting sentence; the substantive claims are nonetheless supported by the body text.",
-      "The source is the original publisher (European Energy press release), so authority passes.",
-      "No legal instrument is being asserted as adopted or in force beyond the source's statement that e-SAF sub-mandates come into force from 2030; the candidate does not overstate legal status."
+      "All claims are supported by the supplied press release: MoU signed 19 Nov 2026; Kassø operational since May 2025 with capacity up to 42,000 t/y e-methanol; Turbe FEED close to completion end-2026 and operational in 2030; heads of terms between Metafuels and Norwegian for Turbe offtake; showcase flight via PSI demonstration plant in Switzerland; 90% lifecycle-emission reduction attributed to Metafuels as a company claim.",
+      "Capacity status correctly distinguished: Kassø operational; Turbe planned/operational target 2030; showcase flight planned without date.",
+      "Legal status: ReFuelEU Aviation e-SAF sub-mandates stated as coming into force from 2030, matching source wording; no adoption/entry-into-force confusion introduced.",
+      "Uncertainty statement correctly notes absence of volumes, prices, CO2 source, catalyst, energy input, TRL, Turbe capacity, and LCA method in the supplied material.",
+      "Only English claims provided; translation_meaning inapplicable and therefore true."
     ],
     "candidate_sha256": "4577cabaf4f141881483eadb9c1d00a35c83be8917add1923880a9f8c502f188",
     "window": "2026-11-23",
@@ -73,7 +74,7 @@
     "status": "VERIFIED",
     "reasons": [],
     "source_url": "https://carbicrete.com/2026-amazon-deployment/",
-    "checked_at": "2026-12-03T05:50:50.572261+00:00",
+    "checked_at": "2026-12-04T06:34:25.609245+00:00",
     "source_sha256": "a9fc11d50e4bbc87fe04f2a658fe384a486e85b994106b6a15fa5a66fb157fc2",
     "checks": {
       "support": true,
@@ -89,14 +90,15 @@
       "Montreal, November 2, 2026 – CarbiCrete, a leading firm in the decarbonization of concrete, has supplied Amazon with three different products at a new Amazon UK delivery station in Stockton-on-Tees.",
       "In the first wide-scale deployment of its cement-free pavers anywhere in the world, CarbiCrete products now cover around 6,400m² of paving across parking spaces and footpaths at the site.",
       "The delivery station is Amazon’s first building to pursue the latest version (v1.1) of Living Future’s Zero Carbon Certification",
-      "CarbiCrete’s technology replaces 100% of the cement content in masonry and hardscape products with a steel-making by-product, avoiding cement-related emissions. The company then uses carbon dioxide to cure its concrete, permanently storing captured carbon within the products"
+      "CarbiCrete’s technology replaces 100% of the cement content in masonry and hardscape products with a steel-making by-product, avoiding cement-related emissions. The company then uses carbon dioxide to cure its concrete, permanently storing captured carbon within the products",
+      "“Seeing CarbiCrete products deployed at this scale is an important milestone for our technology and for lower-carbon construction more broadly.,” says Gary Belisle, CarbiCrete’s CEO."
     ],
     "notes": [
-      "All substantive claims (three products, Stockton-on-Tees UK delivery station, ~6,400 m² paving across parking and footpaths, first wide-scale deployment of cement-free pavers, 100% cement replacement with steel-making by-product, CO2 curing storing captured carbon, Amazon's first building pursuing Living Future Zero Carbon Certification v1.1) are supported by the source text.",
-      "The candidate correctly flags the dateline (Montreal, November 2, 2026) as conflicting with the listed publication date (2026-10-30) and does not use it as the event date; this is a disclosed uncertainty, not an unsupported claim.",
-      "The candidate correctly notes absence of CO2 quantity, mix specification, mechanical performance, cost and TRL data, and characterizes the release as company-supplied without independent verification.",
-      "The source is the original publisher (CarbiCrete), consistent with the primary authority designation.",
-      "No legal/regulatory status claims are made, so legal_status_effective_date is inapplicable and passes.",
+      "All substantive claims (three products, Stockton-on-Tees UK delivery station, ~6,400 m² paving across parking and footpaths, first wide-scale deployment of cement-free pavers, 100% cement replacement with steel-making by-product, CO2 curing storing captured carbon, Amazon's first building pursuing Living Future Zero Carbon Certification v1.1) are directly supported by the source text.",
+      "The candidate correctly flags the dateline discrepancy: source dateline is 'Montreal, November 2, 2026' while the listed publication date is 2026-10-30; the candidate does not use the dateline as the event date, so no contradiction arises.",
+      "The candidate correctly notes absence of CO2 quantity, mix specification, mechanical performance, cost and TRL data; these are omissions, not unsupported assertions.",
+      "Source is the original publisher (CarbiCrete), consistent with the primary authority designation.",
+      "No legal/regulatory claims are made, so legal_status_effective_date is inapplicable and passes.",
       "Only English is provided; no translation comparison is required, so translation_meaning passes."
     ],
     "candidate_sha256": "78dd0f34797dee2089728e09a3c0c8010faee2e65884cd580cb33d8916436874",
@@ -110,7 +112,7 @@
       "publication date not grounded in original source"
     ],
     "source_url": "https://renewable-carbon.eu/news/nutzung-von-co2-hefe-und-strom-schlagen-zwei-fliegen-mit-einer-klappe/",
-    "checked_at": "2026-12-03T05:50:55.358909+00:00",
+    "checked_at": "2026-12-04T06:34:29.923811+00:00",
     "source_sha256": "c80dbeea4a73a508df93665ac71a49ad1795953f5e7f89bedfa708059961bfed",
     "checks": {}
   },
@@ -131,7 +133,7 @@
       "conflicting or unsupported numerical data"
     ],
     "source_url": "https://www.ineratec.de/en/glossary/refueleu-aviation_en",
-    "checked_at": "2026-12-03T05:50:56.832266+00:00",
+    "checked_at": "2026-12-04T06:34:31.769245+00:00",
     "source_sha256": "4bb214e3d76619782e6270ca1e57406425f702df0e9317abfb408f676cc4fa75",
     "checks": {}
   },
@@ -157,14 +159,6 @@
     "source_url": "https://www.gov.uk/government/collections/industrial-technical-research",
     "reasons": [
       "news/company/industry/government: gate decides"
-    ]
-  },
-  {
-    "id": "a-2b47cbb9dc31b7a575fd",
-    "status": "REJECTED",
-    "source_url": "https://sbr.com.sg/energy-offshore/news/ssfa-revises-green-financing-criteria-four-key-sectors",
-    "reasons": [
-      "unknown or outside publication window"
     ]
   },
   {
@@ -221,14 +215,6 @@
     "source_url": "https://carbonherald.com/japanese-dac-startup-planet-savers-secures-over-10m-to-scale-its-zeolite-based-technology",
     "reasons": [
       "below threshold"
-    ]
-  },
-  {
-    "id": "a-5e7d3f46814a230cc6b5",
-    "status": "REJECTED",
-    "source_url": "https://www.alberta.ca/release.cfm?xID=98167954820D3-00B6-6A55-A40A22FBA96168AD",
-    "reasons": [
-      "unknown or outside publication window"
     ]
   },
   {
@@ -341,14 +327,6 @@
     "source_url": "https://biofuels-news.com/news/varopreem-sets-out-value-growth-strategy-to-2030-driving-the-next-phase-of-growth",
     "reasons": [
       "news/company/industry/government: gate decides"
-    ]
-  },
-  {
-    "id": "a-e8f0de48c7007a703fac",
-    "status": "REJECTED",
-    "source_url": "https://royaldutchshellplc.com/2026/11/05/shells-new-green-jet-fuel-deal-a-deep-dive-into-the-239-million-moroccan-project-still-awaiting-financing-approval",
-    "reasons": [
-      "unknown or outside publication window"
     ]
   },
   {
