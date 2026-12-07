@@ -1,41 +1,10 @@
 [
   {
-    "id": "a-a0bd848360b6a00f971d",
-    "status": "QUARANTINED",
-    "reasons": [
-      "conflicting or unsupported numerical data"
-    ],
-    "source_url": "https://www.ineratec.de/en/news/era-th2-selected-funding-eu-innovation-fund",
-    "checked_at": "2026-12-06T14:53:57.311291+00:00",
-    "source_sha256": "b34d37cad0979dd0bc6c8eb74eee8e098e1096ca2e8c75815e37a08553ae8201",
-    "checks": {}
-  },
-  {
-    "id": "a-aabde105c39e8145bda4",
-    "status": "QUARANTINED",
-    "reasons": [
-      "semantic evidence checks failed"
-    ],
-    "source_url": "https://europeanenergy.com/2026/10/29/greenfield-global-and-european-energy-sign-joint-venture-to-establish-a-platform-for-large-scale-e-methanol-production-in-quebec-canada/",
-    "checked_at": "2026-12-06T14:53:57.811425+00:00",
-    "source_sha256": "d49c258edc322cb82fefe8af0aea5e2d56790d24503f78fe4dad901e0690e369",
-    "checks": {
-      "support": true,
-      "dates": true,
-      "quantities_units_conditions": true,
-      "no_contradictions": true,
-      "authority": true,
-      "capacity_status": true,
-      "legal_status_effective_date": true,
-      "translation_meaning": true
-    }
-  },
-  {
     "id": "a-b70bda6c57b9c78ea55c",
     "status": "VERIFIED",
     "reasons": [],
     "source_url": "https://europeanenergy.com/2026/11/19/european-energy-metafuels-and-norwegian-partner-to-develop-danish-e-saf/",
-    "checked_at": "2026-12-06T14:54:01.106899+00:00",
+    "checked_at": "2026-12-07T17:47:52.354856+00:00",
     "source_sha256": "de46e530f2542b988df581b601c67752d3c07a4ab1aa123443d28759f37e9adf",
     "checks": {
       "support": true,
@@ -53,97 +22,56 @@
       "its operational e-methanol facility at Kassø in southern Denmark",
       "Front end engineering and design is close to completion (end 2026), and the plant will be operational in 2030.",
       "The partnership builds on heads of terms already in place between Metafuels and Norwegian for the future offtake of e-SAF from Turbe",
-      "Metafuels will convert into synthetic aviation fuel using its aerobrew demonstration plant at PSI in Switzerland",
-      "Under ReFuelEU Aviation, e-SAF sub-mandates come into force from 2030",
-      "began operating in May 2025, is the world’s first large-scale e-methanol facility, with capacity of up to 42,000 tonnes of e-methanol a year",
-      "delivering up to 90% lower lifecycle emissions than fossil kerosene"
+      "the partners plan to work towards a showcase flight using European Energy e-methanol converted to e-SAF at Metafuels’ aerobrew demonstration plant in Switzerland",
+      "ahead of e-SAF sub-mandates under ReFuelEU Aviation coming into force in 2030",
+      "delivering up to 90% lower lifecycle emissions than fossil kerosene",
+      "which began operating in May 2025, is the world’s first large-scale e-methanol facility, with capacity of up to 42,000 tonnes of e-methanol a year"
     ],
     "notes": [
       "All claims are supported by the supplied press release: MoU signed 19 Nov 2026; Kassø operational since May 2025 with capacity up to 42,000 t/y e-methanol; Turbe FEED close to completion end-2026 and operational in 2030; heads of terms between Metafuels and Norwegian for Turbe offtake; showcase flight via PSI demonstration plant in Switzerland; ReFuelEU e-SAF sub-mandates from 2030.",
       "The 90% lifecycle-emission reduction is correctly attributed as a Metafuels company claim without method or verification.",
-      "Uncertainty statement correctly notes absence of volumes, prices, CO2 source, catalyst, energy input, TRL, Turbe capacity, and showcase flight date; no FID or financing reported.",
-      "Capacity status is correctly distinguished: Kassø operational; Turbe planned/under development (FEED stage); showcase flight planned.",
+      "Uncertainty claim correctly notes absence of volumes, prices, CO2 source, catalyst, energy input, TRL, Turbe capacity, and showcase flight date; no FID or financing is reported.",
+      "Capacity status is correctly framed: Kassø operational; Turbe planned/operational target 2030; showcase flight planned.",
       "Legal status: ReFuelEU e-SAF sub-mandates described as coming into force from 2030, consistent with source wording.",
-      "Only English claims provided; translation check inapplicable and passes."
+      "Only English text is provided; no Chinese translation to compare, so translation_meaning is inapplicable and passes."
     ],
     "candidate_sha256": "4577cabaf4f141881483eadb9c1d00a35c83be8917add1923880a9f8c502f188",
     "window": "2026-11-23",
     "eligible_for_window": true
   },
   {
-    "id": "a-ea5c41f9e27e092f78d3",
-    "status": "VERIFIED",
-    "reasons": [],
-    "source_url": "https://carbicrete.com/2026-amazon-deployment/",
-    "checked_at": "2026-12-06T14:54:05.144927+00:00",
-    "source_sha256": "a9fc11d50e4bbc87fe04f2a658fe384a486e85b994106b6a15fa5a66fb157fc2",
-    "checks": {
-      "support": true,
-      "dates": true,
-      "quantities_units_conditions": true,
-      "no_contradictions": true,
-      "authority": true,
-      "capacity_status": true,
-      "legal_status_effective_date": true,
-      "translation_meaning": true
-    },
-    "citations": [
-      "CarbiCrete, a leading firm in the decarbonization of concrete, has supplied Amazon with three different products at a new Amazon UK delivery station in Stockton-on-Tees.",
-      "In the first wide-scale deployment of its cement-free pavers anywhere in the world, CarbiCrete products now cover around 6,400m² of paving across parking spaces and footpaths at the site.",
-      "The delivery station is Amazon’s first building to pursue the latest version (v1.1) of Living Future’s Zero Carbon Certification",
-      "CarbiCrete’s technology replaces 100% of the cement content in masonry and hardscape products with a steel-making by-product, avoiding cement-related emissions. The company then uses carbon dioxide to cure its concrete, permanently storing captured carbon within the products",
-      "Montreal, November 2, 2026 – CarbiCrete"
-    ],
-    "notes": [
-      "All substantive claims (three products, Stockton-on-Tees UK delivery station, ~6,400 m² paving across parking and footpaths, first wide-scale deployment of cement-free pavers, 100% cement replacement with steel-making by-product, CO2 curing storing captured carbon, Amazon's first building pursuing Living Future Zero Carbon Certification v1.1) are directly supported by the source text.",
-      "The candidate correctly flags the dateline (Montreal, November 2, 2026) as conflicting with the listed publication date (2026-10-30) and does not use it as the event date; the source gives no separate event date, so the uncertainty note is accurate.",
-      "The candidate correctly notes absence of CO2 quantity, mix/by-product specification, mechanical performance, cost, and TRL data in the source.",
-      "The 'why_it_matters' and 'practical_implication' fields are analytical framing rather than factual claims requiring source support; they do not contradict the source.",
-      "Source is the original publisher (CarbiCrete), consistent with the primary authority designation.",
-      "No legal/regulatory claims are made, so legal_status_effective_date is inapplicable and passes."
-    ],
-    "candidate_sha256": "78dd0f34797dee2089728e09a3c0c8010faee2e65884cd580cb33d8916436874",
-    "window": "2026-11-09",
-    "eligible_for_window": true
+    "id": "a-7f5d386d61b092d0b849",
+    "status": "QUARANTINED",
+    "source_url": "https://doi.org/10.1021/jacsau.6c01734",
+    "reasons": [
+      "original-source extraction failed: HTTPError"
+    ]
   },
   {
-    "id": "a-c6d36ec57b529971cfe2",
+    "id": "a-aaa89d2e278a2f50112a",
     "status": "QUARANTINED",
     "reasons": [
       "publication date not grounded in original source"
     ],
-    "source_url": "https://renewable-carbon.eu/news/nutzung-von-co2-hefe-und-strom-schlagen-zwei-fliegen-mit-einer-klappe/",
-    "checked_at": "2026-12-06T14:54:08.814278+00:00",
-    "source_sha256": "c80dbeea4a73a508df93665ac71a49ad1795953f5e7f89bedfa708059961bfed",
+    "source_url": "https://renewable-carbon.eu/news/pop-mart-partners-with-tencent-to-debut-carbon-utilization-tech-in-toy-collectibles/",
+    "checked_at": "2026-12-07T17:47:58.146983+00:00",
+    "source_sha256": "f5c97d2628a7c991f2d00fa61c08d80c475a835e7b7c6ed9083162c0400af6e1",
     "checks": {}
   },
   {
-    "id": "a-ffd6c4c1319d87971540",
+    "id": "a-09890c29b585bbb9cd41",
     "status": "QUARANTINED",
-    "source_url": "https://doi.org/10.1016/j.apcatb.2026.127699",
+    "source_url": "https://doi.org/10.1016/j.fuel.2026.142459",
     "reasons": [
-      "original-source extraction failed: ValueError"
+      "below threshold"
     ]
   },
   {
-    "id": "a-432b0bf0a4af472b572a",
-    "status": "QUARANTINED",
+    "id": "a-0e88867f7c2c597936c0",
+    "status": "REJECTED",
+    "source_url": "http://www.indiagazette.com/news/279459757/jindal-steel-to-complete-pilot-project-to-convert-carbon-emissions-into-industrial-raw-materials-by-march-2027-naveen-ahlawat",
     "reasons": [
-      "publication date not grounded in original source",
-      "unsupported value/unit combination",
-      "conflicting or unsupported numerical data"
-    ],
-    "source_url": "https://www.ineratec.de/en/glossary/refueleu-aviation_en",
-    "checked_at": "2026-12-06T14:54:10.044065+00:00",
-    "source_sha256": "4bb214e3d76619782e6270ca1e57406425f702df0e9317abfb408f676cc4fa75",
-    "checks": {}
-  },
-  {
-    "id": "a-13204973c305cc58ce97",
-    "status": "QUARANTINED",
-    "source_url": "https://co2value.eu/co2-value-europe-joins-call-for-a-strong-eu-ets-to-support-cleaner-chemicals",
-    "reasons": [
-      "headline only (listed)"
+      "unknown or outside publication window"
     ]
   },
   {
@@ -179,115 +107,35 @@
     ]
   },
   {
-    "id": "a-31e9b56385055d9aa33f",
-    "status": "QUARANTINED",
-    "source_url": "https://www.covestro.com/press/covestro-launches-coatings-and-adhesives-raw-materials-for-automotive-and-furniture-in-apac",
-    "reasons": [
-      "news/company/industry/government: gate decides"
-    ]
-  },
-  {
-    "id": "a-3e9efe69d253b6ed6ebf",
-    "status": "QUARANTINED",
-    "source_url": "https://carbonherald.com/cop31-why-carbon-capture-may-be-the-lifeline-for-data-centers",
-    "reasons": [
-      "CCU term without utilization context"
-    ]
-  },
-  {
-    "id": "a-3f478c3cd12b9e0b2e34",
-    "status": "QUARANTINED",
-    "source_url": "https://www.manifoldtimes.com/news/china-zhejiang-ocean-university-plans-methanol-bunkering-vessel-design-tender",
-    "reasons": [
-      "CCU term without utilization context"
-    ]
-  },
-  {
-    "id": "a-43caf5ff06c608cd014f",
-    "status": "QUARANTINED",
-    "source_url": "https://carbonherald.com/gevo-posts-record-83-million-revenue-as-carbon-business-fuels-quarterly-profit",
-    "reasons": [
-      "CCU term without utilization context"
-    ]
-  },
-  {
-    "id": "a-4a45fe04c77a0263c4fc",
-    "status": "QUARANTINED",
-    "source_url": "https://carbonherald.com/sublime-to-supply-low-carbon-cement-for-meta-data-center",
-    "reasons": [
-      "news/company/industry/government: gate decides"
-    ]
-  },
-  {
-    "id": "a-576863eccc54fd1d1673",
-    "status": "QUARANTINED",
-    "source_url": "https://carbonherald.com/japanese-dac-startup-planet-savers-secures-over-10m-to-scale-its-zeolite-based-technology",
-    "reasons": [
-      "below threshold"
-    ]
-  },
-  {
-    "id": "a-5e7d3f46814a230cc6b5",
+    "id": "a-3d5aded7be9569702986",
     "status": "REJECTED",
-    "source_url": "https://www.alberta.ca/release.cfm?xID=98167954820D3-00B6-6A55-A40A22FBA96168AD",
+    "source_url": "https://www.gov.uk/government/publications/desnz-spending-over-500-july-2024",
     "reasons": [
       "unknown or outside publication window"
     ]
   },
   {
-    "id": "a-6d4c724905fe56afe03e",
+    "id": "a-43246f84befe816dcdad",
     "status": "QUARANTINED",
-    "source_url": "https://carbonherald.com/eight-leading-developers-are-helping-shape-an-eu-crcf-methodology-for-erw",
+    "source_url": "https://biofuelsdigest.com/deutsche-aircraft-and-twelve-announce-partnership-to-advance-100-efuel-flight",
+    "reasons": [
+      "headline only (listed)"
+    ]
+  },
+  {
+    "id": "a-56f8452b2f74332a5d84",
+    "status": "QUARANTINED",
+    "source_url": "https://www.manifoldtimes.com/news/gena-solutions-total-renewable-and-low-carbon-methanol-project-pipeline-rises-from-61-5-to-62-1-mt-by-2033",
+    "reasons": [
+      "headline only (listed)"
+    ]
+  },
+  {
+    "id": "a-60aa5002c831872494c2",
+    "status": "QUARANTINED",
+    "source_url": "https://www.covestro.com/press/massachusetts-draws-a-hard-line-on-identity-fraud-with-new-polycarbonate-drivers-license",
     "reasons": [
       "news/company/industry/government: gate decides"
-    ]
-  },
-  {
-    "id": "a-7adca28dcfacea0198c7",
-    "status": "QUARANTINED",
-    "source_url": "https://www.covestro.com/press/covestro-and-fraunhofer-umsicht-turn-end-of-life-vehicle-waste-into-basic-chemicals",
-    "reasons": [
-      "news/company/industry/government: gate decides"
-    ]
-  },
-  {
-    "id": "a-8068160b38b5eb7e6ec4",
-    "status": "QUARANTINED",
-    "source_url": "https://carbonherald.com/econetix-adds-nearly-485000-rwanda-credits-to-corsia-eligible-supply",
-    "reasons": [
-      "news/company/industry/government: gate decides"
-    ]
-  },
-  {
-    "id": "a-8c2dde7c46a625804147",
-    "status": "QUARANTINED",
-    "source_url": "https://carbonherald.com/occidental-targets-4-million-tonnes-of-co2-supply-through-new-carbon-capture-partnerships",
-    "reasons": [
-      "CCU term without utilization context"
-    ]
-  },
-  {
-    "id": "a-a13f9bb69694d3ee9dd2",
-    "status": "QUARANTINED",
-    "source_url": "https://carbonherald.com/canada-launches-landmark-carbon-removal-procurement-listing-19-approved-suppliers",
-    "reasons": [
-      "CCU term without utilization context"
-    ]
-  },
-  {
-    "id": "a-a4f6ad81e10e28d65ae3",
-    "status": "QUARANTINED",
-    "source_url": "https://www.manifoldtimes.com/news/fratelli-cosulich-marks-keel-laying-of-fourth-methanol-ready-chemical-bunker-tanker",
-    "reasons": [
-      "CCU term without utilization context"
-    ]
-  },
-  {
-    "id": "a-b2b40aecddd9892eb505",
-    "status": "QUARANTINED",
-    "source_url": "https://carbonherald.com/cop31-carbon-removal-and-ccus-included-in-cop31-cover-decision-talks",
-    "reasons": [
-      "CCU topic"
     ]
   },
   {
@@ -299,51 +147,67 @@
     ]
   },
   {
-    "id": "a-d54397ce276da192e178",
+    "id": "a-c8f29ebd4f422aab11a1",
     "status": "QUARANTINED",
-    "source_url": "https://carbonherald.com/cop31-draft-accord-drops-fossil-fuel-phaseout-language-in-favor-of-carbon-capture",
-    "reasons": [
-      "CCU term without utilization context"
-    ]
-  },
-  {
-    "id": "a-dce9eaf33482c33f7687",
-    "status": "QUARANTINED",
-    "source_url": "https://biofuels-news.com/news/varopreem-sets-out-value-growth-strategy-to-2030-driving-the-next-phase-of-growth",
+    "source_url": "https://www.covestro.com/press/covestro-invests-in-plastics-recycler-ausell-to-strengthen-circular-supply-chain",
     "reasons": [
       "news/company/industry/government: gate decides"
     ]
   },
   {
-    "id": "a-f12f1cc32d681b2355ca",
+    "id": "a-d6644f01f9ab0a20a504",
     "status": "QUARANTINED",
-    "source_url": "https://www.gov.uk/government/news/8th-uk-taiwan-energy-dialogue-and-21st-uk-taiwan-renewable-energy-conference",
+    "source_url": "https://www.ineratec.de/en/glossary/methanization",
     "reasons": [
       "below threshold"
     ]
   },
   {
-    "id": "a-f7cc28143f20b0e1f03e",
+    "id": "a-e8b55e1f71c4e9fe6205",
     "status": "QUARANTINED",
-    "source_url": "https://openalex.org/W7242046513",
+    "source_url": "https://biofuelsdigest.com/bremenports-tests-methanol-diesel-blend-on-dredging-barge",
+    "reasons": [
+      "CCU term without utilization context"
+    ]
+  },
+  {
+    "id": "a-edd209a3891b9b8bd1e3",
+    "status": "REJECTED",
+    "source_url": "https://doi.org/10.1002/ece2.70195",
+    "reasons": [
+      "no CCU term"
+    ]
+  },
+  {
+    "id": "a-f4dc4cbd3c69aad8133d",
+    "status": "QUARANTINED",
+    "source_url": "https://renewable-carbon.eu/news/co2-based-fuels-and-chemicals-conference-2027-call-for-abstracts-now-open-2-2",
+    "reasons": [
+      "below threshold"
+    ]
+  },
+  {
+    "id": "a-f9e3b048769d416a1bb4",
+    "status": "QUARANTINED",
+    "source_url": "https://www.manifoldtimes.com/news/china-sinobunker-completes-first-bonded-green-methanol-bunkering-op-in-western-shenzhen",
     "reasons": [
       "headline only (listed)"
     ]
   },
   {
-    "id": "a-faf6e713ceae399d5ffe",
+    "id": "a-fd99bc07a9c624c8f56a",
     "status": "QUARANTINED",
-    "source_url": "https://co2value.eu/great-british-chemicals-advancing-circular-chemistry-through-industrial-carbon-reuse",
+    "source_url": "https://www.gov.uk/government/publications/uk-carbon-management-innovation-challenge",
     "reasons": [
-      "below threshold"
+      "CCU term without utilization context"
     ]
   },
   {
-    "id": "a-fee6ad7abece028d6987",
+    "id": "a-fe009c94c16095cb6ae7",
     "status": "REJECTED",
-    "source_url": "https://renewable-carbon.eu/news/yeast-and-electricity-convert-co2-into-valuable-chemicals",
+    "source_url": "https://www.gov.uk/government/news/britain-backs-super-batteries-and-first-pumped-hydro-in-40-years",
     "reasons": [
-      "duplicate of a-c6d36ec57b529971cfe2"
+      "unknown or outside publication window"
     ]
   }
 ]
