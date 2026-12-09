@@ -4,7 +4,7 @@
     "status": "VERIFIED",
     "reasons": [],
     "source_url": "https://europeanenergy.com/2026/11/19/european-energy-metafuels-and-norwegian-partner-to-develop-danish-e-saf/",
-    "checked_at": "2026-12-08T17:26:12.212180+00:00",
+    "checked_at": "2026-12-09T19:39:17.678726+00:00",
     "source_sha256": "de46e530f2542b988df581b601c67752d3c07a4ab1aa123443d28759f37e9adf",
     "checks": {
       "support": true,
@@ -22,18 +22,17 @@
       "its operational e-methanol facility at Kassø in southern Denmark",
       "Front end engineering and design is close to completion (end 2026), and the plant will be operational in 2030.",
       "The partnership builds on heads of terms already in place between Metafuels and Norwegian for the future offtake of e-SAF from Turbe",
-      "the partners plan to work towards a showcase flight using European Energy e-methanol converted to e-SAF at Metafuels’ aerobrew demonstration plant in Switzerland",
-      "ahead of e-SAF sub-mandates under ReFuelEU Aviation coming into force in 2030",
+      "Metafuels will convert into synthetic aviation fuel using its aerobrew demonstration plant at PSI in Switzerland",
       "delivering up to 90% lower lifecycle emissions than fossil kerosene",
-      "which began operating in May 2025, is the world’s first large-scale e-methanol facility, with capacity of up to 42,000 tonnes of e-methanol a year"
+      "Under ReFuelEU Aviation, e-SAF sub-mandates come into force from 2030",
+      "which began operating in May 2025, is the world’s first large-scale e-methanol facility, with capacity of up to 42,000 tonnes of e-methanol a year."
     ],
     "notes": [
-      "All claims are supported by the supplied press release: MoU signed 19 Nov 2026; Kassø operational since May 2025 with capacity up to 42,000 t/y e-methanol; Turbe FEED close to completion end-2026 and operational in 2030; heads of terms between Metafuels and Norwegian for Turbe offtake; showcase flight via PSI demonstration plant in Switzerland; ReFuelEU e-SAF sub-mandates from 2030.",
-      "The 90% lifecycle-emission reduction is correctly attributed as a Metafuels company claim without method or verification.",
-      "Uncertainty claim correctly notes absence of volumes, prices, CO2 source, catalyst, energy input, TRL, Turbe capacity, and showcase flight date; no FID or financing is reported.",
-      "Capacity status is correctly framed: Kassø operational; Turbe planned/operational target 2030; showcase flight planned.",
-      "Legal status: ReFuelEU e-SAF sub-mandates described as coming into force from 2030, consistent with source wording.",
-      "Only English text is provided; no Chinese translation to compare, so translation_meaning is inapplicable and passes."
+      "All claims are supported by the supplied press release: MoU signed 19 Nov 2026; Kassø operational since May 2025 with capacity up to 42,000 t/y e-methanol; Turbe FEED close to completion end-2026 and operational in 2030; heads of terms between Metafuels and Norwegian for Turbe offtake; showcase flight via PSI demonstration plant in Switzerland; 90% lifecycle-emission reduction attributed to Metafuels as a company claim.",
+      "Capacity status correctly distinguished: Kassø operational; Turbe planned/operational target 2030; showcase flight planned without date.",
+      "Legal status: ReFuelEU Aviation e-SAF sub-mandates stated as coming into force from 2030, matching source wording; no adoption/entry-into-force confusion introduced.",
+      "Uncertainty statement correctly notes absence of volumes, prices, CO2 source, catalyst, energy input, TRL, Turbe capacity, and LCA method in the supplied material.",
+      "Only English claims provided; translation_meaning inapplicable and therefore true."
     ],
     "candidate_sha256": "4577cabaf4f141881483eadb9c1d00a35c83be8917add1923880a9f8c502f188",
     "window": "2026-11-23",
@@ -44,7 +43,7 @@
     "status": "VERIFIED",
     "reasons": [],
     "source_url": "https://carbonherald.com/carboncure-eyes-new-global-markets-amid-a-shifting-us-political-landscape/",
-    "checked_at": "2026-12-08T17:26:15.705778+00:00",
+    "checked_at": "2026-12-09T19:39:21.620952+00:00",
     "source_sha256": "2987fcbc574291aa54a2ed842c3e102e65984d33f8e184f91be3df307475cb4b",
     "checks": {
       "support": true,
@@ -60,17 +59,17 @@
       "The company is now targeting expansion in Japan, South Korea, and Europe",
       "“The changing political landscape in the US has not necessarily been [helpful] for us and our technology to date. That’s why we’re looking more globally, specifically Europe,” said CarbonCure’s APAC and EMEA Vice President Brad Vickers.",
       "the US market has become less predictable and supportive",
-      "CarbonCure will explore the deployment of its solution across different markets in Europe, attracted by the EU’s exemption of specific carbon mineralization pathways from emissions trading system costs",
-      "The achieved results are verified by third parties like carbon crediting registry Verra",
+      "The achieved results are verified by third parties like carbon crediting registry Verra.",
+      "CarbonCure will explore the deployment of its solution across different markets in Europe, attracted by the EU’s exemption of specific carbon mineralization pathways from emissions trading system costs.",
       "Earlier this year, the company also made a major leadership change, appointing Yuliya Kravtsov as CEO"
     ],
     "notes": [
-      "Source is Carbon Herald, a named trade publication, and the candidate is marked secondary, so authority passes.",
-      "Expansion to Japan, South Korea and Europe is correctly framed as company intention/exploration, not operational capacity.",
-      "The EU ETS exemption is described as referenced without naming the provision or legal status, consistent with the source, which does not specify the provision or its legal status.",
-      "The source says the CEO appointment occurred 'earlier this year' and 'months after'; the candidate's note that the appointment date is imprecise is consistent.",
-      "No quantities, units, costs, capacities or timelines beyond 2027 exploration appear in the source, and the candidate does not assert any.",
-      "The quote about the US political landscape is used as the supporting excerpt across claims; it directly supports the what_changed claim and is consistent with the others."
+      "All claims are supported by the Carbon Herald article: expansion targets Japan, South Korea and Europe; Vickers quote on US political landscape; EU ETS exemption of specific carbon mineralization pathways; Verra third-party verification; 2027 European deployment exploration; Yuliya Kravtsov CEO appointment 'earlier this year'.",
+      "Candidate correctly marks the source as secondary (trade publication) and flags uncertainty: no named projects, capacities, investment figures, costs or signed partnerships; EU ETS provision not named; CO2 source unspecified; no verified performance/LCA numbers; CEO appointment date imprecise ('earlier this year').",
+      "No quantities, units or operating conditions are asserted, so quantities_units_conditions passes trivially.",
+      "No legal status or effective date is asserted for the EU ETS exemption; the candidate explicitly notes the provision and legal status are not named, so legal_status_effective_date passes.",
+      "Capacity status is correctly framed as company intentions/exploration rather than operational or planned capacity.",
+      "English claims are the only language present; translation_meaning passes as inapplicable."
     ],
     "candidate_sha256": "93673cc02daf406ebc1006c319d8ab1e360c45751b8eefed49f7c54dbf426408",
     "window": "2026-12-07",
@@ -91,7 +90,7 @@
       "publication date not grounded in original source"
     ],
     "source_url": "https://renewable-carbon.eu/news/pop-mart-partners-with-tencent-to-debut-carbon-utilization-tech-in-toy-collectibles/",
-    "checked_at": "2026-12-08T17:26:21.366534+00:00",
+    "checked_at": "2026-12-09T19:39:27.140679+00:00",
     "source_sha256": "f5c97d2628a7c991f2d00fa61c08d80c475a835e7b7c6ed9083162c0400af6e1",
     "checks": {}
   },
@@ -106,7 +105,7 @@
       "evidence excerpt absent from original"
     ],
     "source_url": "https://carbonherald.com/co2-removals-recognized-in-kenyas-national-circular-economy-strategy/",
-    "checked_at": "2026-12-08T17:26:22.172188+00:00",
+    "checked_at": "2026-12-09T19:39:27.994275+00:00",
     "source_sha256": "492fe12e95feaf637134480f5324683106107c85d558f06fc9f0802d23e355c1",
     "checks": {}
   },
@@ -117,7 +116,7 @@
       "conflicting or unsupported numerical data"
     ],
     "source_url": "https://co2value.eu/eic-announces-e50-million-funding-for-carbon-removal-and-utilisation/",
-    "checked_at": "2026-12-08T17:26:24.172024+00:00",
+    "checked_at": "2026-12-09T19:39:30.016765+00:00",
     "source_sha256": "758bee1ea19c4727f60b2d5b24d54fcfccbecde4e0ff2b4ae7d375d1d827b5a3",
     "checks": {}
   },
