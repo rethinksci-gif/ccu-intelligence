@@ -4,7 +4,7 @@
     "status": "VERIFIED",
     "reasons": [],
     "source_url": "https://europeanenergy.com/2026/11/19/european-energy-metafuels-and-norwegian-partner-to-develop-danish-e-saf/",
-    "checked_at": "2026-12-12T21:15:19.206005+00:00",
+    "checked_at": "2026-12-13T20:34:50.234934+00:00",
     "source_sha256": "de46e530f2542b988df581b601c67752d3c07a4ab1aa123443d28759f37e9adf",
     "checks": {
       "support": true,
@@ -19,19 +19,21 @@
     "citations": [
       "European Energy, Norwegian and Metafuels have signed a memorandum of understanding to develop an e-SAF value chain for Denmark.",
       "Copenhagen, Denmark, 19th November 2026",
-      "Front end engineering and design is close to completion (end 2026), and the plant will be operational in 2030.",
+      "The partners will explore the supply of Danish e-methanol from European Energy to Metafuels’ first commercial-scale aerobrew facility in Rotterdam",
       "The partnership builds on heads of terms already in place between Metafuels and Norwegian for the future offtake of e-SAF from Turbe",
-      "Metafuels will convert into synthetic aviation fuel using its aerobrew demonstration plant at PSI in Switzerland",
-      "Under ReFuelEU Aviation, e-SAF sub-mandates come into force from 2030",
+      "Front end engineering and design is close to completion (end 2026), and the plant will be operational in 2030.",
+      "the partners plan to work towards a showcase flight using European Energy e-methanol converted to e-SAF at Metafuels’ aerobrew demonstration plant in Switzerland",
       "Its Kassø facility in southern Denmark, which began operating in May 2025, is the world’s first large-scale e-methanol facility, with capacity of up to 42,000 tonnes of e-methanol a year.",
-      "delivering up to 90% lower lifecycle emissions than fossil kerosene"
+      "delivering up to 90% lower lifecycle emissions than fossil kerosene",
+      "Under ReFuelEU Aviation, e-SAF sub-mandates come into force from 2030"
     ],
     "notes": [
-      "All claims are supported by the supplied press release: MoU signed 19 Nov 2026; Kassø operational since May 2025 with capacity up to 42,000 t/y e-methanol; Turbe FEED close to completion end-2026 and operational in 2030; heads of terms between Metafuels and Norwegian for Turbe offtake; showcase flight at PSI Switzerland; ReFuelEU e-SAF sub-mandates from 2030.",
-      "Capacity status correctly distinguished: Kassø operational; Turbe planned/operational target 2030; showcase flight planned without date.",
-      "Uncertainty claim correctly notes non-binding MoU, absence of volumes/prices/CO2 source/catalyst/TRL, and that the 90% lifecycle-emission reduction is a Metafuels company claim without method.",
-      "Legal status: ReFuelEU e-SAF sub-mandates described as coming into force from 2030, consistent with source wording.",
-      "Source is the original publisher (European Energy press release), dated 2026-11-19, matching candidate date."
+      "All claims are supported by the supplied press release: MoU signed 19 Nov 2026; Kassø operational since May 2025 with capacity up to 42,000 t/y e-methanol; Turbe FEED close to completion end-2026 and operational in 2030; heads of terms between Metafuels and Norwegian for Turbe offtake; showcase flight via PSI demonstration plant in Switzerland; ReFuelEU e-SAF sub-mandates from 2030.",
+      "The 90% lifecycle-emission reduction is correctly attributed as a Metafuels company claim without method or verification.",
+      "Uncertainty claim correctly notes absence of volumes, prices, CO2 source, catalyst, energy input, TRL, Turbe capacity, and showcase flight date.",
+      "Capacity status is correctly distinguished: Kassø operational; Turbe planned/operational target 2030; showcase flight planned.",
+      "Legal status: ReFuelEU e-SAF sub-mandates described as coming into force from 2030, matching the source.",
+      "Only English text supplied; no Chinese translation to compare, so translation_meaning is inapplicable and passes."
     ],
     "candidate_sha256": "4577cabaf4f141881483eadb9c1d00a35c83be8917add1923880a9f8c502f188",
     "window": "2026-11-23",
@@ -42,7 +44,7 @@
     "status": "VERIFIED",
     "reasons": [],
     "source_url": "https://carbonherald.com/carboncure-eyes-new-global-markets-amid-a-shifting-us-political-landscape/",
-    "checked_at": "2026-12-12T21:15:21.617088+00:00",
+    "checked_at": "2026-12-13T20:34:53.300037+00:00",
     "source_sha256": "2987fcbc574291aa54a2ed842c3e102e65984d33f8e184f91be3df307475cb4b",
     "checks": {
       "support": true,
@@ -57,18 +59,18 @@
     "citations": [
       "The company is now targeting expansion in Japan, South Korea, and Europe",
       "“The changing political landscape in the US has not necessarily been [helpful] for us and our technology to date. That’s why we’re looking more globally, specifically Europe,” said CarbonCure’s APAC and EMEA Vice President Brad Vickers.",
-      "the US market has become less predictable and supportive",
       "CarbonCure will explore the deployment of its solution across different markets in Europe, attracted by the EU’s exemption of specific carbon mineralization pathways from emissions trading system costs.",
       "The achieved results are verified by third parties like carbon crediting registry Verra.",
-      "Earlier this year, the company also made a major leadership change, appointing Yuliya Kravtsov as CEO"
+      "Earlier this year, the company also made a major leadership change, appointing Yuliya Kravtsov as CEO to drive CarbonCure’s global growth."
     ],
     "notes": [
-      "Source is Carbon Herald, a named trade publication, and the candidate is marked secondary, so authority passes.",
-      "Expansion to Japan, South Korea and Europe is correctly framed as company intention/exploration ('exploring', 'eye', 'intends'), not as operational or announced capacity.",
-      "The EU ETS exemption is described as a draw referenced by the company without naming the provision or legal status; the candidate's uncertainty note correctly flags this, and no legal status/effective date is asserted, so legal_status_effective_date is inapplicable and passes.",
-      "The CEO appointment is described as 'earlier this year' in the source; the candidate correctly notes the appointment date is imprecise rather than asserting a specific date.",
-      "No quantities, units, capacities, costs or investment figures are claimed, consistent with the source.",
-      "Verra is cited as a third-party verifier in the source, matching the candidate's mention."
+      "All claims are supported by the Carbon Herald article, which is a named trade publication reporting the development (candidate marked secondary).",
+      "Headline 'CarbonCure shifts expansion to Japan, South Korea and Europe' is consistent with the source's 'currently eyeing expansion in Japan, South Korea, and Europe'; the source frames this as exploration/plans, which the candidate's uncertainty field acknowledges.",
+      "The 2027 plans, EU ETS exemption of specific carbon mineralization pathways, Verra verification, and Yuliya Kravtsov CEO appointment are all present in the source.",
+      "The candidate correctly notes the EU ETS exemption is referenced without naming the provision or its legal status; no legal status or effective date is asserted, so legal_status_effective_date is inapplicable and passes.",
+      "No quantities, units, capacities, or operating conditions are asserted, so quantities_units_conditions is inapplicable and passes.",
+      "The candidate's uncertainty field correctly flags that no named projects, capacities, investment figures, or signed partnerships are given, and that the CEO appointment date is imprecise (source says 'earlier this year').",
+      "Only English is provided; no Chinese translation is present, so translation_meaning is inapplicable and passes."
     ],
     "candidate_sha256": "93673cc02daf406ebc1006c319d8ab1e360c45751b8eefed49f7c54dbf426408",
     "window": "2026-12-07",
@@ -89,7 +91,7 @@
       "publication date not grounded in original source"
     ],
     "source_url": "https://renewable-carbon.eu/news/pop-mart-partners-with-tencent-to-debut-carbon-utilization-tech-in-toy-collectibles/",
-    "checked_at": "2026-12-12T21:15:26.111546+00:00",
+    "checked_at": "2026-12-13T20:34:57.481859+00:00",
     "source_sha256": "f5c97d2628a7c991f2d00fa61c08d80c475a835e7b7c6ed9083162c0400af6e1",
     "checks": {}
   },
@@ -104,7 +106,7 @@
       "evidence excerpt absent from original"
     ],
     "source_url": "https://carbonherald.com/co2-removals-recognized-in-kenyas-national-circular-economy-strategy/",
-    "checked_at": "2026-12-12T21:15:26.769078+00:00",
+    "checked_at": "2026-12-13T20:34:58.429203+00:00",
     "source_sha256": "492fe12e95feaf637134480f5324683106107c85d558f06fc9f0802d23e355c1",
     "checks": {}
   },
@@ -115,7 +117,7 @@
       "conflicting or unsupported numerical data"
     ],
     "source_url": "https://co2value.eu/eic-announces-e50-million-funding-for-carbon-removal-and-utilisation/",
-    "checked_at": "2026-12-12T21:15:29.506570+00:00",
+    "checked_at": "2026-12-13T20:35:00.178604+00:00",
     "source_sha256": "758bee1ea19c4727f60b2d5b24d54fcfccbecde4e0ff2b4ae7d375d1d827b5a3",
     "checks": {}
   },
@@ -256,11 +258,27 @@
     ]
   },
   {
+    "id": "a-c10a0ac8b5f940a58294",
+    "status": "REJECTED",
+    "source_url": "https://www.chemeurope.com/en/news/1190378/together-dwe-and-basf-advance-sustainable-methanol-production.html",
+    "reasons": [
+      "unknown or outside publication window"
+    ]
+  },
+  {
     "id": "a-c8f29ebd4f422aab11a1",
     "status": "QUARANTINED",
     "source_url": "https://www.covestro.com/press/covestro-invests-in-plastics-recycler-ausell-to-strengthen-circular-supply-chain",
     "reasons": [
       "news/company/industry/government: gate decides"
+    ]
+  },
+  {
+    "id": "a-ca00d047a6f78b3ac49b",
+    "status": "REJECTED",
+    "source_url": "https://www.hellenicshippingnews.com/wind-sails-e-methanol-and-a-stalled-global-deal-can-hard-to-decarbonise-shipping-go-green",
+    "reasons": [
+      "unknown or outside publication window"
     ]
   },
   {
