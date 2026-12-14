@@ -1526,3 +1526,33 @@ button:disabled {
     display: none;
   }
 }
+
+/* Research directory */
+a.rs-directory {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  box-sizing: border-box;
+  width: min(1100px, 90%);
+  margin: 40px auto 16px;
+  padding: 18px 20px;
+  background: color-mix(in srgb, currentColor 5%, transparent);
+  border-inline-start: 3px solid currentColor;
+  color: inherit;
+  font: 500 14px/1.5 system-ui, sans-serif;
+  text-decoration: none;
+}
+a.rs-directory strong { font-size: 17px; letter-spacing: -.03em; }
+a.rs-directory:hover > span, a.rs-directory:focus-visible > span {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+a.rs-directory:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+@media print { a.rs-directory { display: none; } }
+@media (max-width: 600px) {
+  .overview-head h1, .lead-card h2 { text-wrap: balance; }
+  .overview-intro .text-link { display: inline-flex; align-items: center; min-height: 44px; }
+  header button, header nav a { min-height: 44px; }
+}
