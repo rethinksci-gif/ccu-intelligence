@@ -4,7 +4,7 @@
     "status": "VERIFIED",
     "reasons": [],
     "source_url": "https://europeanenergy.com/2026/11/19/european-energy-metafuels-and-norwegian-partner-to-develop-danish-e-saf/",
-    "checked_at": "2026-12-18T11:48:48.929986+00:00",
+    "checked_at": "2026-12-19T11:12:54.252007+00:00",
     "source_sha256": "de46e530f2542b988df581b601c67752d3c07a4ab1aa123443d28759f37e9adf",
     "checks": {
       "support": true,
@@ -21,22 +21,21 @@
       "The partners will explore the supply of Danish e-methanol from European Energy to Metafuels’ first commercial-scale aerobrew facility in Rotterdam and, longer term, commercial-scale e-SAF production with an increasing share of the value chain located in Denmark.",
       "As a first step to de-risk the value chain ahead of Turbe, the partners plan to work towards a showcase flight using European Energy e-methanol converted to e-SAF at Metafuels’ aerobrew demonstration plant in Switzerland.",
       "The partnership builds on heads of terms already in place between Metafuels and Norwegian for the future offtake of e-SAF from Turbe, Metafuels’ first commercial facility in the Port of Rotterdam.",
-      "Turbe is Metafuels’ first commercial-scale aerobrew facility, located in the Port of Rotterdam. Hosted at the Evos Rotterdam terminal, with McDermott as engineering partner. Front end engineering and design is close to completion (end 2026), and the plant will be operational in 2030.",
+      "Front end engineering and design is close to completion (end 2026), and the plant will be operational in 2030.",
       "Under ReFuelEU Aviation, e-SAF sub-mandates come into force from 2030, driving rapid growth in demand for synthetic fuels.",
-      "Metafuels’ aerobrew process converts renewable methanol into jet fuel with ultra-high carbon efficiency, delivering up to 90% lower lifecycle emissions than fossil kerosene.",
       "Its Kassø facility in southern Denmark, which began operating in May 2025, is the world’s first large-scale e-methanol facility, with capacity of up to 42,000 tonnes of e-methanol a year.",
-      "European Energy will supply e-methanol, which Metafuels will convert into synthetic aviation fuel using its aerobrew demonstration plant at PSI in Switzerland, and Norwegian will take fuel for a flight."
+      "Metafuels’ aerobrew process converts renewable methanol into jet fuel with ultra-high carbon efficiency, delivering up to 90% lower lifecycle emissions than fossil kerosene.",
+      "aerobrew is the piece of the puzzle that turns green methanol into fuel an airline can actually fly on"
     ],
     "notes": [
-      "All substantive claims are traceable to the supplied European Energy press release dated 19 November 2026.",
-      "The MoU is correctly described as non-binding/exploratory; the release states the partners 'will explore' supply and 'plan to work towards' a showcase flight.",
-      "Kassø is correctly described as operational since May 2025 with capacity of up to 42,000 tonnes of e-methanol per year.",
-      "Turbe is correctly described as Metafuels' first commercial-scale facility in the Port of Rotterdam, with FEED close to completion at end-2026 and operation in 2030; the release does not report FID or financing.",
-      "The 90% lifecycle-emission reduction is attributed to Metafuels as a company claim ('delivering up to 90% lower lifecycle emissions'), without method or verification in the release.",
-      "The ReFuelEU Aviation e-SAF sub-mandates are described as coming into force from 2030, matching the release; no legal instrument text is supplied, but the candidate only restates the release's statement.",
-      "The showcase flight is correctly placed first, using European Energy e-methanol converted at Metafuels' aerobrew demonstration plant at PSI in Switzerland, with Norwegian taking fuel for a flight; no date is given.",
-      "The candidate's uncertainty section correctly notes the absence of volumes, prices, CO2 source, catalyst, energy input, TRL, Turbe capacity and e-methanol supply terms in the supplied material.",
-      "The quote field for each claim is a single excerpt from the release rather than a sentence directly supporting every element of the claim; the claims themselves are supported by other passages in the supplied text."
+      "All substantive claims are traceable to the supplied European Energy press release dated 19 November 2026, which is the original publisher (primary authority).",
+      "MoU signing date (19 November 2026) matches the release date and dateline; the showcase flight is correctly described as having no date.",
+      "Kassø figures match: operational since May 2025, capacity up to 42,000 tonnes of e-methanol per year.",
+      "Turbe status is correctly framed as planned: FEED close to completion at end-2026 and operational in 2030, with no FID or financing reported; heads of terms for offtake between Metafuels and Norwegian are correctly attributed.",
+      "The 90% lifecycle-emission reduction is correctly flagged as a Metafuels company claim ('up to 90% lower lifecycle emissions than fossil kerosene') without method or verification.",
+      "ReFuelEU Aviation e-SAF sub-mandates are correctly described as coming into force from 2030, matching the source wording.",
+      "The candidate's quotes are drawn from the Metafuels CEO statement rather than the headline; the headline claim itself is supported by the release title and first bullet, so this is a citation-quality observation, not an unsupported claim.",
+      "The candidate's uncertainty field correctly notes the absence of volumes, prices, CO2 source, catalyst, energy input, TRL and Turbe capacity from the supplied material."
     ],
     "candidate_sha256": "4577cabaf4f141881483eadb9c1d00a35c83be8917add1923880a9f8c502f188",
     "window": "2026-11-23",
@@ -47,7 +46,7 @@
     "status": "VERIFIED",
     "reasons": [],
     "source_url": "https://carbonherald.com/carboncure-eyes-new-global-markets-amid-a-shifting-us-political-landscape/",
-    "checked_at": "2026-12-18T11:48:52.687145+00:00",
+    "checked_at": "2026-12-19T11:12:57.797516+00:00",
     "source_sha256": "2987fcbc574291aa54a2ed842c3e102e65984d33f8e184f91be3df307475cb4b",
     "checks": {
       "support": true,
@@ -64,16 +63,17 @@
       "“The changing political landscape in the US has not necessarily been [helpful] for us and our technology to date. That’s why we’re looking more globally, specifically Europe,” said CarbonCure’s APAC and EMEA Vice President Brad Vickers.",
       "Even though Vickers has referred to the US as CabonCure’s “bread and butter,” he also shared that the company is now exploring new geographies, since the US market has become less predictable and supportive.",
       "Looking ahead, Vickers has shared that CarbonCure will explore the deployment of its solution across different markets in Europe, attracted by the EU’s exemption of specific carbon mineralization pathways from emissions trading system costs.",
-      "The achieved results are verified by third parties like carbon crediting registry Verra.",
+      "The company is also eyeing the Asia Pacific market, which is paying stronger attention to verified carbon savings. In this area, CarbonCure intends to use its systems to generate verified carbon credits following Verra’s methodology.",
+      "Each CarbonCure system comes with telemetry that measures the CO2 mineralization and cement reduction in real time. The achieved results are verified by third parties like carbon crediting registry Verra.",
       "Earlier this year, the company also made a major leadership change, appointing Yuliya Kravtsov as CEO to drive CarbonCure’s global growth."
     ],
     "notes": [
-      "All expansion statements are framed as company intentions/exploration ('exploring', 'eye', 'intends to shift focus'), consistent with the candidate's uncertainty field; no operational or announced capacity is claimed.",
-      "The candidate correctly notes the EU ETS exemption is referenced without naming the provision or its legal status; the source likewise gives no legal citation, so no legal-status claim is made.",
-      "The candidate's statement that the CEO appointment date is imprecise matches the source ('months after', 'Earlier this year').",
-      "The candidate's mention of Verra verification is supported by the source ('verified by third parties like carbon crediting registry Verra').",
-      "The candidate's 'no named projects, capacities, investment figures, costs or signed partnerships' is consistent with the source text, which provides none.",
-      "The candidate's 'why_it_matters' and 'practical_implication' fields are analytical framing rather than factual claims; they do not assert unsupported specifics."
+      "All expansion statements are framed as company intentions/exploration ('exploring', 'eye', 'intends to shift focus'), and the candidate correctly labels them as intentions rather than operational or committed capacity.",
+      "The candidate's uncertainty note is accurate: the source names no projects, capacities, investment figures, costs or signed partnerships, and references the EU ETS exemption without naming the provision or its legal status.",
+      "The CEO appointment is described in the source only as 'earlier this year' / 'months after', so the candidate's statement that the appointment date is imprecise is supported.",
+      "The candidate correctly attributes the EU ETS exemption reference to the source without asserting its legal status, so the legal_status_effective_date check is inapplicable and passes.",
+      "The candidate is marked secondary and the source is Carbon Herald, a named trade publication reporting the development, so the authority check passes.",
+      "The quoted excerpt is identical in the candidate and source; the bracketed '[helpful]' reflects the source's own bracketed text."
     ],
     "candidate_sha256": "93673cc02daf406ebc1006c319d8ab1e360c45751b8eefed49f7c54dbf426408",
     "window": "2026-12-07",
@@ -94,7 +94,7 @@
       "publication date not grounded in original source"
     ],
     "source_url": "https://renewable-carbon.eu/news/pop-mart-partners-with-tencent-to-debut-carbon-utilization-tech-in-toy-collectibles/",
-    "checked_at": "2026-12-18T11:48:57.386563+00:00",
+    "checked_at": "2026-12-19T11:13:02.879062+00:00",
     "source_sha256": "f5c97d2628a7c991f2d00fa61c08d80c475a835e7b7c6ed9083162c0400af6e1",
     "checks": {}
   },
@@ -109,7 +109,7 @@
       "evidence excerpt absent from original"
     ],
     "source_url": "https://carbonherald.com/co2-removals-recognized-in-kenyas-national-circular-economy-strategy/",
-    "checked_at": "2026-12-18T11:48:57.989141+00:00",
+    "checked_at": "2026-12-19T11:13:03.810772+00:00",
     "source_sha256": "492fe12e95feaf637134480f5324683106107c85d558f06fc9f0802d23e355c1",
     "checks": {}
   },
@@ -120,7 +120,7 @@
       "conflicting or unsupported numerical data"
     ],
     "source_url": "https://co2value.eu/eic-announces-e50-million-funding-for-carbon-removal-and-utilisation/",
-    "checked_at": "2026-12-18T11:48:59.636484+00:00",
+    "checked_at": "2026-12-19T11:13:06.370419+00:00",
     "source_sha256": "758bee1ea19c4727f60b2d5b24d54fcfccbecde4e0ff2b4ae7d375d1d827b5a3",
     "checks": {}
   },
