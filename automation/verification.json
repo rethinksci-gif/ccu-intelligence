@@ -1,81 +1,23 @@
 [
   {
-    "id": "a-b70bda6c57b9c78ea55c",
-    "status": "VERIFIED",
-    "reasons": [],
-    "source_url": "https://europeanenergy.com/2026/11/19/european-energy-metafuels-and-norwegian-partner-to-develop-danish-e-saf/",
-    "checked_at": "2026-12-20T11:23:47.161363+00:00",
-    "source_sha256": "de46e530f2542b988df581b601c67752d3c07a4ab1aa123443d28759f37e9adf",
-    "checks": {
-      "support": true,
-      "dates": true,
-      "quantities_units_conditions": true,
-      "no_contradictions": true,
-      "authority": true,
-      "capacity_status": true,
-      "legal_status_effective_date": true,
-      "translation_meaning": true
-    },
-    "citations": [
-      "European Energy, Norwegian and Metafuels have signed a memorandum of understanding to develop an e-SAF value chain for Denmark.",
-      "The partners will explore the supply of Danish e-methanol from European Energy to Metafuels’ first commercial-scale aerobrew facility in Rotterdam and, longer term, commercial-scale e-SAF production with an increasing share of the value chain located in Denmark.",
-      "As a first step to de-risk the value chain ahead of Turbe, the partners plan to work towards a showcase flight using European Energy e-methanol converted to e-SAF at Metafuels’ aerobrew demonstration plant in Switzerland.",
-      "The partnership builds on heads of terms already in place between Metafuels and Norwegian for the future offtake of e-SAF from Turbe, Metafuels’ first commercial facility in the Port of Rotterdam.",
-      "Front end engineering and design is close to completion (end 2026), and the plant will be operational in 2030.",
-      "Its Kassø facility in southern Denmark, which began operating in May 2025, is the world’s first large-scale e-methanol facility, with capacity of up to 42,000 tonnes of e-methanol a year.",
-      "Metafuels’ aerobrew process converts renewable methanol into jet fuel with ultra-high carbon efficiency, delivering up to 90% lower lifecycle emissions than fossil kerosene.",
-      "Under ReFuelEU Aviation, e-SAF sub-mandates come into force from 2030, driving rapid growth in demand for synthetic fuels.",
-      "aerobrew is the piece of the puzzle that turns green methanol into fuel an airline can actually fly on"
+    "id": "a-56452b4fe4d5d4316433",
+    "status": "QUARANTINED",
+    "reasons": [
+      "publication date not grounded in original source",
+      "unsupported value/unit combination"
     ],
-    "notes": [
-      "All substantive claims are traceable to the supplied European Energy press release dated 19 November 2026: the MoU among European Energy, Metafuels and Norwegian; the exploration of e-methanol supply to Metafuels' Rotterdam Turbe facility; the planned showcase flight via the PSI demonstration plant in Switzerland; the heads of terms between Metafuels and Norwegian for Turbe offtake; and the ReFuelEU Aviation e-SAF sub-mandates from 2030.",
-      "Kassø figures match the source: operational since May 2025, capacity up to 42,000 tonnes of e-methanol per year.",
-      "Turbe status is correctly framed as a target: FEED close to completion at end-2026 and operation in 2030, with no FID or financing reported.",
-      "The 90% lifecycle-emission reduction is correctly attributed as a Metafuels company claim ('up to 90% lower lifecycle emissions than fossil kerosene') without method or verification in the release.",
-      "The candidate's uncertainty section correctly notes the absence of volumes, prices, CO2 source, catalyst, energy input, TRL, Turbe capacity and a showcase-flight date.",
-      "The quoted excerpt used for the headline and other fields is a Metafuels CEO statement rather than a headline; the headline itself is a paraphrase of the release title and first bullet, which is supported, but the quote field is not the direct evidence for the headline wording.",
-      "The ReFuelEU Aviation reference is correctly limited to the source's statement that e-SAF sub-mandates come into force from 2030; no legal instrument text was supplied, and the candidate makes no stronger legal claim."
-    ],
-    "candidate_sha256": "4577cabaf4f141881483eadb9c1d00a35c83be8917add1923880a9f8c502f188",
-    "window": "2026-11-23",
-    "eligible_for_window": true
+    "source_url": "https://renewable-carbon.eu/news/new-approach-improves-carbon-capture-conversion/",
+    "checked_at": "2026-12-21T13:50:19.354368+00:00",
+    "source_sha256": "b3a6d194e13e90b4bbfa417da0e251c98f3ef85e36d498ec6af6bdef6e3c7118",
+    "checks": {}
   },
   {
-    "id": "a-6c36a405da8a667ae82c",
-    "status": "VERIFIED",
-    "reasons": [],
-    "source_url": "https://carbonherald.com/carboncure-eyes-new-global-markets-amid-a-shifting-us-political-landscape/",
-    "checked_at": "2026-12-20T11:23:52.419127+00:00",
-    "source_sha256": "2987fcbc574291aa54a2ed842c3e102e65984d33f8e184f91be3df307475cb4b",
-    "checks": {
-      "support": true,
-      "dates": true,
-      "quantities_units_conditions": true,
-      "no_contradictions": true,
-      "authority": true,
-      "capacity_status": true,
-      "legal_status_effective_date": true,
-      "translation_meaning": true
-    },
-    "citations": [
-      "The company is now targeting expansion in Japan, South Korea, and Europe, as changing US political conditions, evolving European regulations, and Asian CO2 savings demand present high-potential opportunities for its carbon mineralization technology.",
-      "“The changing political landscape in the US has not necessarily been [helpful] for us and our technology to date. That’s why we’re looking more globally, specifically Europe,” said CarbonCure’s APAC and EMEA Vice President Brad Vickers.",
-      "Even though Vickers has referred to the US as CabonCure’s “bread and butter,” he also shared that the company is now exploring new geographies, since the US market has become less predictable and supportive.",
-      "Looking ahead, Vickers has shared that CarbonCure will explore the deployment of its solution across different markets in Europe, attracted by the EU’s exemption of specific carbon mineralization pathways from emissions trading system costs.",
-      "The company is also eyeing the Asia Pacific market, which is paying stronger attention to verified carbon savings. In this area, CarbonCure intends to use its systems to generate verified carbon credits following Verra’s methodology.",
-      "Each CarbonCure system comes with telemetry that measures the CO2 mineralization and cement reduction in real time. The achieved results are verified by third parties like carbon crediting registry Verra.",
-      "Earlier this year, the company also made a major leadership change, appointing Yuliya Kravtsov as CEO to drive CarbonCure’s global growth."
-    ],
-    "notes": [
-      "All expansion statements are framed as company intentions/exploration, consistent with the source; no operational, planned-capacity or investment figures are claimed.",
-      "The EU ETS exemption is referenced only as a draw cited by the company, without asserting a legal provision or effective date, so the legal-status check is inapplicable and passes.",
-      "The candidate correctly notes the absence of named projects, capacities, costs, partnerships, CO2 source, and verified performance/LCA numbers.",
-      "The CEO appointment is described as 'earlier this year' in the source and the candidate flags the date as imprecise rather than asserting a specific date.",
-      "Carbon Herald is a named trade publication reporting the development, satisfying the secondary-source authority requirement."
-    ],
-    "candidate_sha256": "93673cc02daf406ebc1006c319d8ab1e360c45751b8eefed49f7c54dbf426408",
-    "window": "2026-12-07",
-    "eligible_for_window": true
+    "id": "a-3855125ff2a71bcbba29",
+    "status": "QUARANTINED",
+    "source_url": "https://doi.org/10.1021/jacs.6c15429",
+    "reasons": [
+      "original-source extraction failed: HTTPError"
+    ]
   },
   {
     "id": "a-7f5d386d61b092d0b849",
@@ -86,40 +28,80 @@
     ]
   },
   {
-    "id": "a-aaa89d2e278a2f50112a",
+    "id": "a-cc26fe1a4cffe1dfbe12",
+    "status": "QUARANTINED",
+    "source_url": "https://doi.org/10.1016/j.ijggc.2026.104841",
+    "reasons": [
+      "original-source extraction failed: ValueError"
+    ]
+  },
+  {
+    "id": "a-112e8b9cc2e9771dbb43",
+    "status": "VERIFIED",
+    "reasons": [],
+    "source_url": "https://co2value.eu/circular-economy-act-europe-needs-a-more-ambitious-approach-to-carbon-circularity/",
+    "checked_at": "2026-12-21T13:50:22.785440+00:00",
+    "source_sha256": "3868e4a654511fcc21453f04def10f32665eea0a8d5bd2c4122dce9c0d478408",
+    "checks": {
+      "support": true,
+      "dates": true,
+      "quantities_units_conditions": true,
+      "no_contradictions": true,
+      "authority": true,
+      "capacity_status": true,
+      "legal_status_effective_date": true,
+      "translation_meaning": true
+    },
+    "citations": [
+      "The publication of the Circular Economy Act (CEA) this week is an important step towards strengthening Europe’s feedstock circularity. However, when it comes to carbon circularity, the European Commission needs to raise its ambition.",
+      "Yet the CEA places a strong emphasis on mechanical recycling, while giving limited consideration to chemical recycling, sustainable biomass and Carbon Capture and Utilisation (CCU).",
+      "the upcoming Biotech Act II, expected in the first half of 2027, is set to support the uptake of sustainably sourced biomass, CCU and waste as feedstocks for industrial production.",
+      "While the Industrial Accelerator Act (IAA) proposal already recognises biomass, recycled waste and CCU as sustainable carbon sources, the CEA does not yet give them the same consideration.",
+      "We urge the European Commission and Member States to adopt a coherent, technology-agnostic policy framework that supports all these pathways and creates the conditions for their industrial deployment and market uptake."
+    ],
+    "notes": [
+      "All substantive claims are supported by the CO2 Value Europe text: the CEA publication 'this week', the emphasis on mechanical recycling and limited consideration of chemical recycling, sustainable biomass and CCU, the IAA proposal's recognition of biomass, recycled waste and CCU, and Biotech Act II expected in the first half of 2027.",
+      "The candidate correctly frames the item as a position statement rather than legal text and does not assert any operational capacity, adoption date or entry-into-force date; the legal_status_effective_date and capacity_status checks are therefore inapplicable and pass.",
+      "The source is the original publisher (CO2 Value Europe), so the authority check passes.",
+      "The uncertainty and practical_implication claims are appropriately qualified and do not overstate the source."
+    ],
+    "candidate_sha256": "8d7ca327017c1ea7cdc0566ad33ffd57ebb66db10fcba9709322d20aa5b1ff4c",
+    "window": "2026-12-21",
+    "eligible_for_window": true
+  },
+  {
+    "id": "a-3f44497bafe723a5d703",
     "status": "QUARANTINED",
     "reasons": [
       "publication date not grounded in original source"
     ],
-    "source_url": "https://renewable-carbon.eu/news/pop-mart-partners-with-tencent-to-debut-carbon-utilization-tech-in-toy-collectibles/",
-    "checked_at": "2026-12-20T11:23:58.922585+00:00",
-    "source_sha256": "f5c97d2628a7c991f2d00fa61c08d80c475a835e7b7c6ed9083162c0400af6e1",
+    "source_url": "https://www.ineratec.de/en/glossary/europes-e-saf-ambitions-need-investment-not-just-targets",
+    "checked_at": "2026-12-21T13:50:25.311582+00:00",
+    "source_sha256": "fa2d0a380ee5e2813cb41dfb1198b659782fb69a58011bf688e4ad425705d376",
     "checks": {}
   },
   {
-    "id": "a-dbcbefaab54e8ed04fa2",
+    "id": "a-c354a28e8ccbfc68cda8",
     "status": "QUARANTINED",
     "reasons": [
-      "evidence excerpt absent from original",
-      "evidence excerpt absent from original",
-      "evidence excerpt absent from original",
-      "evidence excerpt absent from original",
-      "evidence excerpt absent from original"
+      "publication date not grounded in original source"
     ],
-    "source_url": "https://carbonherald.com/co2-removals-recognized-in-kenyas-national-circular-economy-strategy/",
-    "checked_at": "2026-12-20T11:23:59.473889+00:00",
-    "source_sha256": "492fe12e95feaf637134480f5324683106107c85d558f06fc9f0802d23e355c1",
+    "source_url": "https://www.ineratec.de/en/glossary/hydrocracking",
+    "checked_at": "2026-12-21T13:50:26.071128+00:00",
+    "source_sha256": "b59c61e772915a1bd96103ecea013a3b0ff25e29060cadf47e27b486f1928183",
     "checks": {}
   },
   {
-    "id": "a-f907339c97b3960f403a",
+    "id": "a-fce290acc1de9bc82745",
     "status": "QUARANTINED",
     "reasons": [
-      "conflicting or unsupported numerical data"
+      "publication date not grounded in original source",
+      "conflicting or unsupported numerical data",
+      "unsupported value/unit combination"
     ],
-    "source_url": "https://co2value.eu/eic-announces-e50-million-funding-for-carbon-removal-and-utilisation/",
-    "checked_at": "2026-12-20T11:24:01.841554+00:00",
-    "source_sha256": "758bee1ea19c4727f60b2d5b24d54fcfccbecde4e0ff2b4ae7d375d1d827b5a3",
+    "source_url": "https://renewable-carbon.eu/news/ark-capture-solutions-raises-over-e5-4-million-to-scale-up-its-carbon-capture/",
+    "checked_at": "2026-12-21T13:50:27.698986+00:00",
+    "source_sha256": "bf348c4ea0e6bdd9cbab32ff3dd0ba0d98015f95419ac61aedf56cc58b634328",
     "checks": {}
   },
   {
@@ -131,115 +113,99 @@
     ]
   },
   {
-    "id": "a-0e88867f7c2c597936c0",
-    "status": "REJECTED",
-    "source_url": "http://www.indiagazette.com/news/279459757/jindal-steel-to-complete-pilot-project-to-convert-carbon-emissions-into-industrial-raw-materials-by-march-2027-naveen-ahlawat",
-    "reasons": [
-      "unknown or outside publication window"
-    ]
-  },
-  {
-    "id": "a-1243aa626a5d49da32a7",
+    "id": "a-10c4a17d640c63fd1b27",
     "status": "QUARANTINED",
-    "source_url": "https://carbonherald.com/the-mars-first-of-a-kind-foak-lab-is-looking-to-back-canadian-climate-tech-innovations",
-    "reasons": [
-      "CCU term without utilization context"
-    ]
-  },
-  {
-    "id": "a-23240981659fc915af5b",
-    "status": "QUARANTINED",
-    "source_url": "https://biofuels-news.com/news/honeywell-technologies-and-keppel-to-advance-low-carbon-fuels-development",
-    "reasons": [
-      "below threshold"
-    ]
-  },
-  {
-    "id": "a-29e53d0c8bc645004113",
-    "status": "QUARANTINED",
-    "source_url": "https://www.gov.uk/government/collections/industrial-technical-research",
+    "source_url": "https://carbonherald.com/regenerate-the-economy-buys-50-stake-in-a-dutch-beccs-project-appoints-new-chief-investment-officer",
     "reasons": [
       "news/company/industry/government: gate decides"
     ]
   },
   {
-    "id": "a-2b47cbb9dc31b7a575fd",
+    "id": "a-11e977316a734e39d282",
+    "status": "QUARANTINED",
+    "source_url": "https://carbonherald.com/mombak-delivers-mclaren-credits-ahead-of-schedule-and-locks-in-major-new-deals",
+    "reasons": [
+      "news/company/industry/government: gate decides"
+    ]
+  },
+  {
+    "id": "a-1d808db66448051c8a84",
+    "status": "QUARANTINED",
+    "source_url": "https://carbonherald.com/germany-awards-e4-92b-in-carbon-contracts-across-13-industrial-projects",
+    "reasons": [
+      "news/company/industry/government: gate decides"
+    ]
+  },
+  {
+    "id": "a-1e9b3c05b19b121f8af7",
+    "status": "QUARANTINED",
+    "source_url": "https://carbonherald.com/montana-helium-and-carbon-storage-project-gets-federal-green-light",
+    "reasons": [
+      "CCU term without utilization context"
+    ]
+  },
+  {
+    "id": "a-231fe776538077b6ac31",
     "status": "REJECTED",
-    "source_url": "https://sbr.com.sg/energy-offshore/news/ssfa-revises-green-financing-criteria-four-key-sectors",
+    "source_url": "https://www.gov.uk/government/news/energy-reforms-to-restore-public-control-to-bring-down-bills",
     "reasons": [
       "unknown or outside publication window"
     ]
   },
   {
-    "id": "a-2e124034f30f460cae9e",
+    "id": "a-23a0c89d36dfd35f676b",
+    "status": "QUARANTINED",
+    "source_url": "https://biofuels-news.com/news/ebb-publishes-study-on-demand-for-renewable-fuels-replacing-diesel-and-kerosene",
+    "reasons": [
+      "news/company/industry/government: gate decides"
+    ]
+  },
+  {
+    "id": "a-28ef4c1ae02c57712dac",
+    "status": "QUARANTINED",
+    "source_url": "https://biofuelsdigest.com/alfa-laval-validates-ethanol-use-in-methanol-fuel-supply-system",
+    "reasons": [
+      "CCU term without utilization context"
+    ]
+  },
+  {
+    "id": "a-3797a167d11dcb6f02a1",
+    "status": "QUARANTINED",
+    "source_url": "https://carbonherald.com/neg8-carbon-and-danube-carbon-storage-to-explore-daccs-in-hungary",
+    "reasons": [
+      "news/company/industry/government: gate decides"
+    ]
+  },
+  {
+    "id": "a-4c49d81051a69651b474",
     "status": "REJECTED",
-    "source_url": "https://doi.org/10.1039/d6sc06295d",
+    "source_url": "https://www.gov.uk/government/publications/open-letter-on-connections-reform-gate-2-phase-2-reset",
+    "reasons": [
+      "unknown or outside publication window"
+    ]
+  },
+  {
+    "id": "a-56e7f162b646124f5516",
+    "status": "QUARANTINED",
+    "source_url": "https://www.manifoldtimes.com/news/alfa-laval-expands-marine-fuel-flexibility-with-ethanol-ready-solutions",
+    "reasons": [
+      "CCU term without utilization context"
+    ]
+  },
+  {
+    "id": "a-699fd0eae9a7def94b65",
+    "status": "REJECTED",
+    "source_url": "https://doi.org/10.1002/cite.70204",
     "reasons": [
       "no CCU term"
     ]
   },
   {
-    "id": "a-369c4a69916f5fe0e003",
+    "id": "a-6bc44f7a1b3b788aa661",
     "status": "QUARANTINED",
-    "source_url": "https://carbonherald.com/bund-challenges-germanys-offshore-carbon-storage-legislation-in-court",
-    "reasons": [
-      "news/company/industry/government: gate decides"
-    ]
-  },
-  {
-    "id": "a-3e9efe69d253b6ed6ebf",
-    "status": "QUARANTINED",
-    "source_url": "https://carbonherald.com/cop31-why-carbon-capture-may-be-the-lifeline-for-data-centers",
+    "source_url": "https://carbonherald.com/ms-reinsurance-invests-in-a-carbon-removals-portfolio-via-climeworks-solutions",
     "reasons": [
       "CCU term without utilization context"
-    ]
-  },
-  {
-    "id": "a-43246f84befe816dcdad",
-    "status": "QUARANTINED",
-    "source_url": "https://biofuelsdigest.com/deutsche-aircraft-and-twelve-announce-partnership-to-advance-100-efuel-flight",
-    "reasons": [
-      "headline only (listed)"
-    ]
-  },
-  {
-    "id": "a-56f8452b2f74332a5d84",
-    "status": "QUARANTINED",
-    "source_url": "https://www.manifoldtimes.com/news/gena-solutions-total-renewable-and-low-carbon-methanol-project-pipeline-rises-from-61-5-to-62-1-mt-by-2033",
-    "reasons": [
-      "headline only (listed)"
-    ]
-  },
-  {
-    "id": "a-60aa5002c831872494c2",
-    "status": "QUARANTINED",
-    "source_url": "https://www.covestro.com/press/massachusetts-draws-a-hard-line-on-identity-fraud-with-new-polycarbonate-drivers-license",
-    "reasons": [
-      "news/company/industry/government: gate decides"
-    ]
-  },
-  {
-    "id": "a-6814a8e9a2e50a9334c8",
-    "status": "QUARANTINED",
-    "source_url": "https://co2value.eu/policy-in-motion-the-autumn-outreach-summary",
-    "reasons": [
-      "below threshold"
-    ]
-  },
-  {
-    "id": "a-7f4693f37227cddc7295",
-    "status": "QUARANTINED",
-    "source_url": "https://carbonherald.com/ozona-ccs-to-acquire-181-mile-trinity-co2-pipeline-system",
-    "reasons": [
-      "CCU term without utilization context"
-    ]
-  },
-  {
-    "id": "a-852d65e4e63b1e7ce984",
-    "status": "QUARANTINED",
-    "source_url": "https://carbonherald.com/oversubscribed-funding-round-brings-captura-over-20m-and-new-investors",
-    "reasons": [
-      "news/company/industry/government: gate decides"
     ]
   },
   {
@@ -251,67 +217,75 @@
     ]
   },
   {
-    "id": "a-896616f30923d5ca3bdf",
+    "id": "a-900a42054ff58a456e40",
     "status": "QUARANTINED",
-    "source_url": "https://carbonherald.com/uk-cement-and-lime-industry-calls-on-government-for-carbon-capture-support",
-    "reasons": [
-      "CCU term without utilization context"
-    ]
-  },
-  {
-    "id": "a-be6f67be88c39ff7c7c8",
-    "status": "REJECTED",
-    "source_url": "https://doi.org/10.1039/d6cc04232e",
-    "reasons": [
-      "no CCU term"
-    ]
-  },
-  {
-    "id": "a-c10a0ac8b5f940a58294",
-    "status": "REJECTED",
-    "source_url": "https://www.chemeurope.com/en/news/1190378/together-dwe-and-basf-advance-sustainable-methanol-production.html",
-    "reasons": [
-      "unknown or outside publication window"
-    ]
-  },
-  {
-    "id": "a-c8f29ebd4f422aab11a1",
-    "status": "QUARANTINED",
-    "source_url": "https://www.covestro.com/press/covestro-invests-in-plastics-recycler-ausell-to-strengthen-circular-supply-chain",
-    "reasons": [
-      "news/company/industry/government: gate decides"
-    ]
-  },
-  {
-    "id": "a-ca00d047a6f78b3ac49b",
-    "status": "REJECTED",
-    "source_url": "https://www.hellenicshippingnews.com/wind-sails-e-methanol-and-a-stalled-global-deal-can-hard-to-decarbonise-shipping-go-green",
-    "reasons": [
-      "unknown or outside publication window"
-    ]
-  },
-  {
-    "id": "a-d1d88cfa2ee7d3771144",
-    "status": "QUARANTINED",
-    "source_url": "https://carbonherald.com/merc-warns-onboard-carbon-capture-faces-commercial-hurdles",
-    "reasons": [
-      "CCU topic"
-    ]
-  },
-  {
-    "id": "a-d6644f01f9ab0a20a504",
-    "status": "QUARANTINED",
-    "source_url": "https://www.ineratec.de/en/glossary/methanization",
+    "source_url": "https://dioxycle.com/dioxycle-and-brenntag-partner-on-electrically-produced-import-independent-critical-chemicals",
     "reasons": [
       "below threshold"
     ]
   },
   {
-    "id": "a-e8b55e1f71c4e9fe6205",
+    "id": "a-980dada58fb5424caa38",
     "status": "QUARANTINED",
-    "source_url": "https://biofuelsdigest.com/bremenports-tests-methanol-diesel-blend-on-dredging-barge",
+    "source_url": "https://carbonherald.com/deep-sky-secures-a-multimillion-green-loan-from-the-national-bank-of-canada",
+    "reasons": [
+      "news/company/industry/government: gate decides"
+    ]
+  },
+  {
+    "id": "a-9aa208ecdbcedf49cb6d",
+    "status": "QUARANTINED",
+    "source_url": "https://carbonherald.com/frontier-backs-arca-on-a-first-of-its-kind-surficial-mineralization-project-in-canada",
+    "reasons": [
+      "CCU topic"
+    ]
+  },
+  {
+    "id": "a-a34b2224f23e20456f74",
+    "status": "QUARANTINED",
+    "source_url": "https://biofuelsdigest.com/greenlyte-celebrates-construction-milestone-on-its-first-industrial-scale-plant",
+    "reasons": [
+      "headline only (listed)"
+    ]
+  },
+  {
+    "id": "a-c3f09aae64fadd4ee864",
+    "status": "QUARANTINED",
+    "source_url": "https://www.gov.uk/government/publications/shared-rural-network-kilchoman-case-study",
+    "reasons": [
+      "news/company/industry/government: gate decides"
+    ]
+  },
+  {
+    "id": "a-c8b94094f51cbab51e1b",
+    "status": "QUARANTINED",
+    "source_url": "https://www.manifoldtimes.com/news/uk-consortium-to-explore-green-hydrogen-and-e-methanol-production-for-shipping-in-leith",
+    "reasons": [
+      "headline only (listed)"
+    ]
+  },
+  {
+    "id": "a-ca75e8a181c951d725f0",
+    "status": "QUARANTINED",
+    "source_url": "https://carbonherald.com/fluor-wins-new-carbon-capture-deal-with-federated-co-operatives-in-canada",
     "reasons": [
       "CCU term without utilization context"
+    ]
+  },
+  {
+    "id": "a-d00819300fe0e1396b71",
+    "status": "QUARANTINED",
+    "source_url": "https://co2value.eu/co%e2%82%82-value-europe-is-co-organising-the-innovation-award-best-co%e2%82%82-utilisation-2027-apply-now",
+    "reasons": [
+      "below threshold"
+    ]
+  },
+  {
+    "id": "a-d0b0dbb3ccc309042310",
+    "status": "QUARANTINED",
+    "source_url": "https://www.covestro.com/press/ten-years-of-lighting-up-scientific-dreams-in-a-silent-world",
+    "reasons": [
+      "news/company/industry/government: gate decides"
     ]
   },
   {
@@ -323,27 +297,19 @@
     ]
   },
   {
-    "id": "a-f4dc4cbd3c69aad8133d",
-    "status": "QUARANTINED",
-    "source_url": "https://renewable-carbon.eu/news/co2-based-fuels-and-chemicals-conference-2027-call-for-abstracts-now-open-2-2",
-    "reasons": [
-      "below threshold"
-    ]
-  },
-  {
-    "id": "a-f9e3b048769d416a1bb4",
-    "status": "QUARANTINED",
-    "source_url": "https://www.manifoldtimes.com/news/china-sinobunker-completes-first-bonded-green-methanol-bunkering-op-in-western-shenzhen",
-    "reasons": [
-      "headline only (listed)"
-    ]
-  },
-  {
     "id": "a-fd99bc07a9c624c8f56a",
     "status": "QUARANTINED",
     "source_url": "https://www.gov.uk/government/publications/uk-carbon-management-innovation-challenge",
     "reasons": [
       "CCU term without utilization context"
+    ]
+  },
+  {
+    "id": "a-fec6c4e69ca6226bfe24",
+    "status": "QUARANTINED",
+    "source_url": "https://www.covestro.com/press/new-covestro-medical-polycarbonate-blend-delivers-excellent-chemical-resistance-paired-with-high-flowability-for-thin-wall-device-design",
+    "reasons": [
+      "news/company/industry/government: gate decides"
     ]
   }
 ]
