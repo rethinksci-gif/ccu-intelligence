@@ -7,7 +7,7 @@
       "unsupported value/unit combination"
     ],
     "source_url": "https://renewable-carbon.eu/news/new-approach-improves-carbon-capture-conversion/",
-    "checked_at": "2026-12-21T13:50:19.354368+00:00",
+    "checked_at": "2026-12-22T13:09:58.405218+00:00",
     "source_sha256": "b3a6d194e13e90b4bbfa417da0e251c98f3ef85e36d498ec6af6bdef6e3c7118",
     "checks": {}
   },
@@ -40,7 +40,7 @@
     "status": "VERIFIED",
     "reasons": [],
     "source_url": "https://co2value.eu/circular-economy-act-europe-needs-a-more-ambitious-approach-to-carbon-circularity/",
-    "checked_at": "2026-12-21T13:50:22.785440+00:00",
+    "checked_at": "2026-12-22T13:10:00.933905+00:00",
     "source_sha256": "3868e4a654511fcc21453f04def10f32665eea0a8d5bd2c4122dce9c0d478408",
     "checks": {
       "support": true,
@@ -60,10 +60,11 @@
       "We urge the European Commission and Member States to adopt a coherent, technology-agnostic policy framework that supports all these pathways and creates the conditions for their industrial deployment and market uptake."
     ],
     "notes": [
-      "All substantive claims are supported by the CO2 Value Europe text: the CEA publication 'this week', the emphasis on mechanical recycling and limited consideration of chemical recycling, sustainable biomass and CCU, the IAA proposal's recognition of biomass, recycled waste and CCU, and Biotech Act II expected in the first half of 2027.",
-      "The candidate correctly frames the item as a position statement rather than legal text and does not assert any operational capacity, adoption date or entry-into-force date; the legal_status_effective_date and capacity_status checks are therefore inapplicable and pass.",
-      "The source is the original publisher (CO2 Value Europe), so the authority check passes.",
-      "The uncertainty and practical_implication claims are appropriately qualified and do not overstate the source."
+      "The source is a CO2 Value Europe position statement published on 2026-12-18; the candidate correctly attributes the claims to the association rather than presenting them as legal text.",
+      "The source says the CEA was published 'this week' and that Biotech Act II is 'expected in the first half of 2027'; the candidate preserves these qualifications and does not assert an exact CEA publication date or adoption timetable.",
+      "The source describes the IAA as a 'proposal' that 'already recognises' biomass, recycled waste and CCU as sustainable carbon sources; the candidate matches this status.",
+      "No quantitative CCU capacity, cost or lifecycle data appears in the source, and the candidate correctly notes their absence.",
+      "The candidate's uncertainty and practical-implication claims are interpretive but consistent with the source's call for a coherent, technology-agnostic framework and its lack of legislative detail."
     ],
     "candidate_sha256": "8d7ca327017c1ea7cdc0566ad33ffd57ebb66db10fcba9709322d20aa5b1ff4c",
     "window": "2026-12-21",
@@ -76,7 +77,7 @@
       "publication date not grounded in original source"
     ],
     "source_url": "https://www.ineratec.de/en/glossary/europes-e-saf-ambitions-need-investment-not-just-targets",
-    "checked_at": "2026-12-21T13:50:25.311582+00:00",
+    "checked_at": "2026-12-22T13:10:05.639314+00:00",
     "source_sha256": "fa2d0a380ee5e2813cb41dfb1198b659782fb69a58011bf688e4ad425705d376",
     "checks": {}
   },
@@ -87,7 +88,7 @@
       "publication date not grounded in original source"
     ],
     "source_url": "https://www.ineratec.de/en/glossary/hydrocracking",
-    "checked_at": "2026-12-21T13:50:26.071128+00:00",
+    "checked_at": "2026-12-22T13:10:06.389237+00:00",
     "source_sha256": "b59c61e772915a1bd96103ecea013a3b0ff25e29060cadf47e27b486f1928183",
     "checks": {}
   },
@@ -100,7 +101,7 @@
       "unsupported value/unit combination"
     ],
     "source_url": "https://renewable-carbon.eu/news/ark-capture-solutions-raises-over-e5-4-million-to-scale-up-its-carbon-capture/",
-    "checked_at": "2026-12-21T13:50:27.698986+00:00",
+    "checked_at": "2026-12-22T13:10:07.987474+00:00",
     "source_sha256": "bf348c4ea0e6bdd9cbab32ff3dd0ba0d98015f95419ac61aedf56cc58b634328",
     "checks": {}
   },
