@@ -3,7 +3,7 @@
   "status": "skipped",
   "window": "2026-12-21",
   "last_publication": "issue-001-research-2026-10-09",
-  "last_successful_check": "2026-12-23T12:54:01.759556+00:00",
+  "last_successful_check": "2026-12-23T12:56:37Z",
   "reasons": [
     "fewer than four original-source verified developments",
     "skipped: 0 original-source verified developments (regular edition needs 4, compact edition 2)",
@@ -12,5 +12,9 @@
   "windows": {
     "2026-12-07": "skipped: 0 original-source verified developments (regular edition needs 4, compact edition 2)",
     "2026-12-21": "skipped: 1 original-source verified developments (regular edition needs 4, compact edition 2)"
-  }
+  },
+  "deployment_status": "confirmed",
+  "confirmed_revision": "62e708af1ed2e24cdcafd28af8cc3d28d0ed092b",
+  "deployment_run_url": "https://github.com/rethinksci-gif/ccu-intelligence/actions/runs/51337323652",
+  "last_confirmed_publication": "issue-001-research-2026-10-09"
 }
