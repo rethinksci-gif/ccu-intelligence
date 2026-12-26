@@ -7,7 +7,7 @@
       "unsupported value/unit combination"
     ],
     "source_url": "https://renewable-carbon.eu/news/new-approach-improves-carbon-capture-conversion/",
-    "checked_at": "2026-12-25T12:51:40.579959+00:00",
+    "checked_at": "2026-12-26T12:08:51.075939+00:00",
     "source_sha256": "b3a6d194e13e90b4bbfa417da0e251c98f3ef85e36d498ec6af6bdef6e3c7118",
     "checks": {}
   },
@@ -28,40 +28,12 @@
     ]
   },
   {
-    "id": "a-112e8b9cc2e9771dbb43",
-    "status": "VERIFIED",
-    "reasons": [],
-    "source_url": "https://co2value.eu/circular-economy-act-europe-needs-a-more-ambitious-approach-to-carbon-circularity/",
-    "checked_at": "2026-12-25T12:51:43.603928+00:00",
-    "source_sha256": "3868e4a654511fcc21453f04def10f32665eea0a8d5bd2c4122dce9c0d478408",
-    "checks": {
-      "support": true,
-      "dates": true,
-      "quantities_units_conditions": true,
-      "no_contradictions": true,
-      "authority": true,
-      "capacity_status": true,
-      "legal_status_effective_date": true,
-      "translation_meaning": true
-    },
-    "citations": [
-      "The publication of the Circular Economy Act (CEA) this week is an important step towards strengthening Europe’s feedstock circularity. However, when it comes to carbon circularity, the European Commission needs to raise its ambition.",
-      "Yet the CEA places a strong emphasis on mechanical recycling, while giving limited consideration to chemical recycling, sustainable biomass and Carbon Capture and Utilisation (CCU).",
-      "the upcoming Biotech Act II, expected in the first half of 2027, is set to support the uptake of sustainably sourced biomass, CCU and waste as feedstocks for industrial production.",
-      "While the Industrial Accelerator Act (IAA) proposal already recognises biomass, recycled waste and CCU as sustainable carbon sources, the CEA does not yet give them the same consideration.",
-      "We urge the European Commission and Member States to adopt a coherent, technology-agnostic policy framework that supports all these pathways and creates the conditions for their industrial deployment and market uptake."
-    ],
-    "notes": [
-      "All substantive claims are supported by the CO2 Value Europe source text: the CEA publication 'this week', the emphasis on mechanical recycling and limited consideration of chemical recycling, sustainable biomass and CCU, the IAA proposal's recognition of biomass, recycled waste and CCU, and Biotech Act II expected in the first half of 2027.",
-      "The candidate correctly frames the material as a CO2 Value Europe position statement rather than legal text and appropriately notes the absence of adoption timetables, definitions and quantitative data.",
-      "The source is the original publisher (CO2 Value Europe), consistent with the candidate's secondary=false designation.",
-      "No capacity, cost or lifecycle figures are asserted, so quantities_units_conditions and capacity_status are inapplicable and pass.",
-      "No legal adoption, entry-into-force or application dates are claimed, so legal_status_effective_date is inapplicable and passes.",
-      "The English claims are the only language provided; translation_meaning is inapplicable and passes."
-    ],
-    "candidate_sha256": "8d7ca327017c1ea7cdc0566ad33ffd57ebb66db10fcba9709322d20aa5b1ff4c",
-    "window": "2026-12-21",
-    "eligible_for_window": true
+    "id": "a-cc26fe1a4cffe1dfbe12",
+    "status": "QUARANTINED",
+    "source_url": "https://doi.org/10.1016/j.ijggc.2026.104841",
+    "reasons": [
+      "original-source extraction failed: ValueError"
+    ]
   },
   {
     "id": "a-3f44497bafe723a5d703",
@@ -70,7 +42,7 @@
       "publication date not grounded in original source"
     ],
     "source_url": "https://www.ineratec.de/en/glossary/europes-e-saf-ambitions-need-investment-not-just-targets",
-    "checked_at": "2026-12-25T12:51:46.233521+00:00",
+    "checked_at": "2026-12-26T12:08:54.985917+00:00",
     "source_sha256": "fa2d0a380ee5e2813cb41dfb1198b659782fb69a58011bf688e4ad425705d376",
     "checks": {}
   },
@@ -81,7 +53,7 @@
       "publication date not grounded in original source"
     ],
     "source_url": "https://www.ineratec.de/en/glossary/hydrocracking",
-    "checked_at": "2026-12-25T12:51:46.941977+00:00",
+    "checked_at": "2026-12-26T12:08:55.909409+00:00",
     "source_sha256": "b59c61e772915a1bd96103ecea013a3b0ff25e29060cadf47e27b486f1928183",
     "checks": {}
   },
@@ -94,7 +66,7 @@
       "unsupported value/unit combination"
     ],
     "source_url": "https://renewable-carbon.eu/news/ark-capture-solutions-raises-over-e5-4-million-to-scale-up-its-carbon-capture/",
-    "checked_at": "2026-12-25T12:51:48.544867+00:00",
+    "checked_at": "2026-12-26T12:08:57.950301+00:00",
     "source_sha256": "bf348c4ea0e6bdd9cbab32ff3dd0ba0d98015f95419ac61aedf56cc58b634328",
     "checks": {}
   },
@@ -112,38 +84,6 @@
     "source_url": "http://www.indiagazette.com/news/279459757/jindal-steel-to-complete-pilot-project-to-convert-carbon-emissions-into-industrial-raw-materials-by-march-2027-naveen-ahlawat",
     "reasons": [
       "unknown or outside publication window"
-    ]
-  },
-  {
-    "id": "a-10c4a17d640c63fd1b27",
-    "status": "QUARANTINED",
-    "source_url": "https://carbonherald.com/regenerate-the-economy-buys-50-stake-in-a-dutch-beccs-project-appoints-new-chief-investment-officer",
-    "reasons": [
-      "news/company/industry/government: gate decides"
-    ]
-  },
-  {
-    "id": "a-11e977316a734e39d282",
-    "status": "QUARANTINED",
-    "source_url": "https://carbonherald.com/mombak-delivers-mclaren-credits-ahead-of-schedule-and-locks-in-major-new-deals",
-    "reasons": [
-      "news/company/industry/government: gate decides"
-    ]
-  },
-  {
-    "id": "a-1d808db66448051c8a84",
-    "status": "QUARANTINED",
-    "source_url": "https://carbonherald.com/germany-awards-e4-92b-in-carbon-contracts-across-13-industrial-projects",
-    "reasons": [
-      "news/company/industry/government: gate decides"
-    ]
-  },
-  {
-    "id": "a-1e9b3c05b19b121f8af7",
-    "status": "QUARANTINED",
-    "source_url": "https://carbonherald.com/montana-helium-and-carbon-storage-project-gets-federal-green-light",
-    "reasons": [
-      "CCU term without utilization context"
     ]
   },
   {
@@ -171,14 +111,6 @@
     ]
   },
   {
-    "id": "a-3797a167d11dcb6f02a1",
-    "status": "QUARANTINED",
-    "source_url": "https://carbonherald.com/neg8-carbon-and-danube-carbon-storage-to-explore-daccs-in-hungary",
-    "reasons": [
-      "news/company/industry/government: gate decides"
-    ]
-  },
-  {
     "id": "a-4c49d81051a69651b474",
     "status": "REJECTED",
     "source_url": "https://www.gov.uk/government/publications/open-letter-on-connections-reform-gate-2-phase-2-reset",
@@ -195,19 +127,11 @@
     ]
   },
   {
-    "id": "a-6bc44f7a1b3b788aa661",
-    "status": "QUARANTINED",
-    "source_url": "https://carbonherald.com/ms-reinsurance-invests-in-a-carbon-removals-portfolio-via-climeworks-solutions",
+    "id": "a-699fd0eae9a7def94b65",
+    "status": "REJECTED",
+    "source_url": "https://doi.org/10.1002/cite.70204",
     "reasons": [
-      "CCU term without utilization context"
-    ]
-  },
-  {
-    "id": "a-88609ce27f2f1e3a9452",
-    "status": "QUARANTINED",
-    "source_url": "https://carbonherald.com/carbon-capture-coalition-submits-class-vi-permitting-reform-proposals-to-epa",
-    "reasons": [
-      "CCU term without utilization context"
+      "no CCU term"
     ]
   },
   {
@@ -216,22 +140,6 @@
     "source_url": "https://dioxycle.com/dioxycle-and-brenntag-partner-on-electrically-produced-import-independent-critical-chemicals",
     "reasons": [
       "below threshold"
-    ]
-  },
-  {
-    "id": "a-980dada58fb5424caa38",
-    "status": "QUARANTINED",
-    "source_url": "https://carbonherald.com/deep-sky-secures-a-multimillion-green-loan-from-the-national-bank-of-canada",
-    "reasons": [
-      "news/company/industry/government: gate decides"
-    ]
-  },
-  {
-    "id": "a-9aa208ecdbcedf49cb6d",
-    "status": "QUARANTINED",
-    "source_url": "https://carbonherald.com/frontier-backs-arca-on-a-first-of-its-kind-surficial-mineralization-project-in-canada",
-    "reasons": [
-      "CCU topic"
     ]
   },
   {
@@ -256,22 +164,6 @@
     "source_url": "https://www.manifoldtimes.com/news/uk-consortium-to-explore-green-hydrogen-and-e-methanol-production-for-shipping-in-leith",
     "reasons": [
       "headline only (listed)"
-    ]
-  },
-  {
-    "id": "a-ca75e8a181c951d725f0",
-    "status": "QUARANTINED",
-    "source_url": "https://carbonherald.com/fluor-wins-new-carbon-capture-deal-with-federated-co-operatives-in-canada",
-    "reasons": [
-      "CCU term without utilization context"
-    ]
-  },
-  {
-    "id": "a-d00819300fe0e1396b71",
-    "status": "QUARANTINED",
-    "source_url": "https://co2value.eu/co%e2%82%82-value-europe-is-co-organising-the-innovation-award-best-co%e2%82%82-utilisation-2027-apply-now",
-    "reasons": [
-      "below threshold"
     ]
   },
   {
