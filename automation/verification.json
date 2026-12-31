@@ -7,7 +7,7 @@
       "unsupported value/unit combination"
     ],
     "source_url": "https://renewable-carbon.eu/news/new-approach-improves-carbon-capture-conversion/",
-    "checked_at": "2026-12-30T13:25:38.094932+00:00",
+    "checked_at": "2026-12-31T13:40:54.149611+00:00",
     "source_sha256": "b3a6d194e13e90b4bbfa417da0e251c98f3ef85e36d498ec6af6bdef6e3c7118",
     "checks": {}
   },
@@ -32,7 +32,7 @@
     "status": "VERIFIED",
     "reasons": [],
     "source_url": "https://co2value.eu/circular-economy-act-europe-needs-a-more-ambitious-approach-to-carbon-circularity/",
-    "checked_at": "2026-12-30T13:25:41.707520+00:00",
+    "checked_at": "2026-12-31T13:40:56.860441+00:00",
     "source_sha256": "3868e4a654511fcc21453f04def10f32665eea0a8d5bd2c4122dce9c0d478408",
     "checks": {
       "support": true,
@@ -54,9 +54,11 @@
     "notes": [
       "The source is a CO2 Value Europe position statement published on 2026-12-18; the candidate correctly identifies it as a position statement rather than legal text.",
       "The source says the CEA was published 'this week' and that Biotech Act II is 'expected in the first half of 2027'; the candidate preserves these qualifications.",
-      "The source states that the IAA proposal already recognises biomass, recycled waste and CCU as sustainable carbon sources, while the CEA does not yet give them the same consideration; the candidate reflects this accurately.",
-      "The candidate's uncertainty statement correctly notes the absence of legislative definitions, adoption timetable, quantitative CCU capacity, cost or lifecycle data, and any guarantee that the Commission will adopt the requested framework.",
-      "No quantitative values, units, operating conditions, or capacity statuses are claimed, so those checks are inapplicable and pass."
+      "The source states that the IAA proposal already recognises biomass, recycled waste and CCU as sustainable carbon sources, while the CEA does not yet give them the same consideration; the candidate reflects this distinction.",
+      "The candidate's uncertainty claim that no exact CEA publication date, legislative definitions, adoption timetable, Biotech Act II details, or quantitative CCU capacity/cost/lifecycle data are given is consistent with the source text.",
+      "No quantitative capacity, cost, or lifecycle figures are claimed, so the quantities/units/conditions check is inapplicable and passes.",
+      "No legal adoption, entry-into-force, or application dates are claimed, so the legal-status/effective-date check is inapplicable and passes.",
+      "The English claims are the only language version supplied; no translation discrepancy is evident."
     ],
     "candidate_sha256": "8d7ca327017c1ea7cdc0566ad33ffd57ebb66db10fcba9709322d20aa5b1ff4c",
     "window": "2026-12-21",
@@ -69,7 +71,7 @@
       "publication date not grounded in original source"
     ],
     "source_url": "https://www.ineratec.de/en/glossary/europes-e-saf-ambitions-need-investment-not-just-targets",
-    "checked_at": "2026-12-30T13:25:44.193553+00:00",
+    "checked_at": "2026-12-31T13:40:59.374528+00:00",
     "source_sha256": "fa2d0a380ee5e2813cb41dfb1198b659782fb69a58011bf688e4ad425705d376",
     "checks": {}
   },
@@ -80,7 +82,7 @@
       "publication date not grounded in original source"
     ],
     "source_url": "https://www.ineratec.de/en/glossary/hydrocracking",
-    "checked_at": "2026-12-30T13:25:45.075315+00:00",
+    "checked_at": "2026-12-31T13:41:00.112501+00:00",
     "source_sha256": "b59c61e772915a1bd96103ecea013a3b0ff25e29060cadf47e27b486f1928183",
     "checks": {}
   },
@@ -93,7 +95,7 @@
       "unsupported value/unit combination"
     ],
     "source_url": "https://renewable-carbon.eu/news/ark-capture-solutions-raises-over-e5-4-million-to-scale-up-its-carbon-capture/",
-    "checked_at": "2026-12-30T13:25:47.373124+00:00",
+    "checked_at": "2026-12-31T13:41:01.858915+00:00",
     "source_sha256": "bf348c4ea0e6bdd9cbab32ff3dd0ba0d98015f95419ac61aedf56cc58b634328",
     "checks": {}
   },
@@ -186,14 +188,6 @@
     ]
   },
   {
-    "id": "a-699fd0eae9a7def94b65",
-    "status": "REJECTED",
-    "source_url": "https://doi.org/10.1002/cite.70204",
-    "reasons": [
-      "no CCU term"
-    ]
-  },
-  {
     "id": "a-6bc44f7a1b3b788aa661",
     "status": "QUARANTINED",
     "source_url": "https://carbonherald.com/ms-reinsurance-invests-in-a-carbon-removals-portfolio-via-climeworks-solutions",
@@ -207,6 +201,14 @@
     "source_url": "https://carbonherald.com/carbon-capture-coalition-submits-class-vi-permitting-reform-proposals-to-epa",
     "reasons": [
       "CCU term without utilization context"
+    ]
+  },
+  {
+    "id": "a-900a42054ff58a456e40",
+    "status": "QUARANTINED",
+    "source_url": "https://dioxycle.com/dioxycle-and-brenntag-partner-on-electrically-produced-import-independent-critical-chemicals",
+    "reasons": [
+      "below threshold"
     ]
   },
   {
@@ -271,6 +273,14 @@
     "source_url": "https://www.covestro.com/press/ten-years-of-lighting-up-scientific-dreams-in-a-silent-world",
     "reasons": [
       "news/company/industry/government: gate decides"
+    ]
+  },
+  {
+    "id": "a-d4385ada4844006d0947",
+    "status": "QUARANTINED",
+    "source_url": "https://doi.org/10.1016/j.checat.2026.101946",
+    "reasons": [
+      "below threshold"
     ]
   },
   {
